@@ -1,0 +1,41 @@
+[project]
+name = "ifc-auditor"
+dynamic = ["version"]
+description = "Check building models against simple rules."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Walid Ghanem" }]
+dependencies = []
+
+[project.scripts]
+ifc-auditor = "ifc_auditor.__main__:run"
+
+[dependency-groups]
+dev = ["pytest>=9", "pytest-cov>=7", "mypy==2.3.1", "ruff==0.16.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "ifc_auditor/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ifc_auditor"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.mypy]
+strict = true
+files = ["ifc_auditor"]
+
+[tool.ruff]
+line-length = 72
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
