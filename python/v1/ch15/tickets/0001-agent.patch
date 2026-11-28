@@ -1,0 +1,63 @@
+diff --git a/ifc_auditor/__main__.py b/ifc_auditor/__main__.py
+index 46b003a..fb66ad2 100644
+--- a/ifc_auditor/__main__.py
++++ b/ifc_auditor/__main__.py
+@@ -1,6 +1,7 @@
+ """The ifc-auditor command line."""
+ 
+ import argparse
++import json
+ import logging
+ import sys
+ from collections.abc import Sequence
+@@ -58,6 +59,9 @@ def build_parser() -> argparse.ArgumentParser:
+         metavar="CSV",
+         help="also write the issues to a CSV file",
+     )
++    check.add_argument(
++        "--format", choices=["text", "json"], default="text"
++    )
+     commands.add_parser(
+         "rules",
+         parents=[common],
+@@ -98,6 +102,15 @@ def main(argv: list[str] | None = None) -> int:
+     except AuditError as err:
+         print(f"error: {err}", file=sys.stderr)
+         return EXIT_INPUT
++    if args.format == "json":
++        rows = [
++            {"id": i.element_id, "rule": i.rule, "message": i.message}
++            for i in issues
++        ]
++        print(json.dumps(rows, indent=2))
++        if args.report is not None:
++            print(f"written: {write_report_csv(issues, args.report)}")
++        return EXIT_OK
+     print(format_report(issues))
+     if args.report is not None:
+         print(f"written: {write_report_csv(issues, args.report)}")
+diff --git a/tests/test_cli.py b/tests/test_cli.py
+index 950c30c..b19f982 100644
+--- a/tests/test_cli.py
++++ b/tests/test_cli.py
+@@ -1,5 +1,7 @@
+ """The command line: commands, options and exit codes."""
+ 
++import json
++
+ import pytest
+ 
+ from ifc_auditor import __version__
+@@ -29,6 +31,12 @@ def test_check_clean_model_exits_0(tmp_path, capsys):
+     assert capsys.readouterr().out == "No issues found.\n"
+ 
+ 
++def test_check_json(capsys, model_path):
++    assert main(["check", str(model_path), "--format", "json"]) == 0
++    rows = json.loads(capsys.readouterr().out)
++    assert rows[0]["id"] == "#7"
++
++
+ def test_settings_change_the_rules(capsys, model_path):
+     main(["check", str(model_path), "--rules", "models/rules.toml"])
+     assert "D1: Width 850" not in capsys.readouterr().out
