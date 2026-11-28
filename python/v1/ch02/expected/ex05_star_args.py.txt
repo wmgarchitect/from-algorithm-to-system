@@ -1,0 +1,4 @@
+41.9
+0
+{'name': 'Pset_DoorCommon', 'properties': {'FireRating': 'EI30', 'IsExternal': False}}
+35.4

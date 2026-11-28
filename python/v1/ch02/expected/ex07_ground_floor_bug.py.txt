@@ -1,0 +1,3 @@
+L00 True False
+L01 False False
+L02 True True

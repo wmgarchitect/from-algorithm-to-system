@@ -1,0 +1,5 @@
+door: 850 mm, needs 900 mm
+None
+door: 950 mm, needs 1000 mm
+D-104: 850 mm, needs 900 mm
+TypeError: check_door() takes from 1 to 2 positional arguments but 3 were given
