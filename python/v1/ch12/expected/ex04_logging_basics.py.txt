@@ -1,0 +1,4 @@
+INFO     rooms: loaded 3 rooms
+WARNING  rooms: room R104 has no area
+ERROR    rooms: schedule L02.csv could not be read
+INFO     rooms.areas: child loggers pass messages up
