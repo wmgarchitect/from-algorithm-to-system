@@ -1,0 +1,5 @@
+id,storey,width,rating
+D1,L00,850,EI30
+D2,L00,1000,EI30
+D3,L01,900,
+['id,storey,width,rating']

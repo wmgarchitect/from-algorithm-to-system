@@ -1,0 +1,11 @@
+{
+  "schema": "ifc-auditor/1",
+  "project": "Small office",
+  "elements": [
+    {"id": "W1", "type": "IfcWall", "storey": "L00",
+     "pset": {"FireRating": "REI60", "IsExternal": true}},
+    {"id": "D1", "type": "IfcDoor", "storey": "L00",
+     "pset": {"FireRating": "EI30", "Width": 850}},
+    {"id": "S1", "type": "IfcSlab", "storey": "L01", "pset": null}
+  ]
+}

@@ -1,0 +1,7 @@
+data/model.json
+model.json model .json
+data True
+data/model.csv
+['model.json']
+['model.json', 'rooms.csv']
+out/reports/L01.csv

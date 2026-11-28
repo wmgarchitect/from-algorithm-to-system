@@ -1,0 +1,5 @@
+11 14
+b'B\xc3\xb6l\xc3\xbcm,'
+Bölüm, Café
+BÃ¶lÃ¼m, CafÃ©
+UnicodeDecodeError: unexpected end of data

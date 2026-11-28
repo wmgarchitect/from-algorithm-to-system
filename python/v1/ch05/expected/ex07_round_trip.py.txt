@@ -1,0 +1,12 @@
+{"grid": ["A", 7.2], "levels": {"0": "L00", "1": "L01"}, "name": "B\u00f6l\u00fcm", "ratio": 0.30000000000000004}
+['A', 7.2] {'0': 'L00', '1': 'L01'}
+False
+{"name": "Bölüm"}
+{
+  "a": [
+    1,
+    2
+  ],
+  "b": 1
+}
+TypeError: Object of type set is not JSON serializable

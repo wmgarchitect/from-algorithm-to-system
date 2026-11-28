@@ -1,0 +1,5 @@
+dict ['elements', 'project', 'schema']
+ifc-auditor/1 3
+True <class 'bool'>
+None
+{"id": "W1", "type": "IfcWall", "storey": "L00", "pset": {"FireRating": "REI60", "IsExternal": true}}
