@@ -1,0 +1,4 @@
+Small office, Kadıköy
+5.0 float
+['L01', 'L02'] {'sort': 'count', 'quiet': False}
+{'min_area': 10.0, 'levels': ['L01', 'L02'], 'sort': 'count'}

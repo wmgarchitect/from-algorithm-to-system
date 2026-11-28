@@ -1,0 +1,8 @@
+# Settings for the level report, in TOML.
+project = "Small office, Kadıköy"
+min_area = 5.0
+levels = ["L01", "L02"]
+
+[output]
+sort = "count"
+quiet = false

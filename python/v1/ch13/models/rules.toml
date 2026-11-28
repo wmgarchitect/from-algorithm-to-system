@@ -1,0 +1,12 @@
+# Rule settings for the small office in Kadıköy.
+
+[rules.fire_rating]
+types = ["IfcWall", "IfcDoor", "IfcSlab"]
+
+[rules.door_width]
+min_width = 850          # the project brief allows 850 mm doors
+
+[rules.storey]
+
+[rules.known_storey]
+storeys = ["L00", "L01"]

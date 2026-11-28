@@ -1,0 +1,16 @@
+# Python's own files
+__pycache__/
+*.pyc
+.venv/
+
+# tool caches
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# what the auditor writes
+out/
+*.tmp
+
+# what the build writes
+dist/
