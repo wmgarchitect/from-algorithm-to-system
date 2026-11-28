@@ -1,0 +1,8 @@
+IfcDoor
+True False
+None not in model
+['W1', 'D1', 'S1']
+W1 L00
+D1 L00
+S1 L01
+L02

@@ -1,0 +1,7 @@
+L00 D2 Width 850 below 900
+L00 W3 missing FireRating
+L01 D1 Width 800 below 900
+L01 W7 missing FireRating
+
+['D1', 'D2', 'W7', 'W3']
+['W7', 'D1', 'W3', 'D2']

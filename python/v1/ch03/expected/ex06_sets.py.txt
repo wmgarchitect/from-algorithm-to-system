@@ -1,0 +1,6 @@
+6 4
+['D1', 'W2']
+['FireRating', 'IsExternal']
+['Height', 'Width']
+['Manufacturer']
+['FireRating', 'Height', 'IsExternal', 'Manufacturer', 'Width']
