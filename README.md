@@ -12,7 +12,7 @@ every chapter has tests that prove the printed output is the real output.
 
 | Volume | Topic | Language | Status |
 |---|---|---|---|
-| 1 | Python and the craft | Python | Chapter 1.1 |
+| 1 | Python and the craft | Python | Chapters 1.1 to 1.15 |
 | 2 | Data and algorithms | Python | Planned |
 | 3 | Software design | Python | Planned |
 | 4 | Geometry and computational design | Python, C# | Planned |
@@ -28,18 +28,35 @@ reading real IFC models and checking IDS requirements in Volume 5.
 ## Layout
 
 ```
-python/v1/ch01/      examples, the ifc-auditor step, the chapter task
-  tests/             tests for the examples, the auditor and the task
-csharp/              C# volumes, later
+python/v1/ch01/ ... ch15/   one folder per chapter: examples, the
+                            ifc-auditor step, the chapter task
+  tests/                    tests for the examples, the auditor and the task
+csharp/                     C# volumes, later
 ```
+
+The auditor grows one step per chapter: version 0.N.0 is chapter 1.N.
 
 ## Run a chapter
 
+Chapters 1.1 to 1.10 share one environment:
+
 ```
-cd python/v1/ch01
-python -m pip install pytest
-python -m pytest tests/test_examples.py tests/test_auditor.py
+cd python/v1
+uv venv
+uv pip install pytest pytest-cov mypy==2.3.1 ruff==0.16.9
+cd ch04
+python -m pytest -q --ignore=tests/test_task.py
 ```
+
+(activate `.venv` first). From chapter 1.11 on, each chapter is a
+uv project:
+
+```
+cd python/v1/ch14
+uv run pytest -q --ignore=tests/test_task.py
+```
+
+Appendix A of the book covers installing Python, uv and Git.
 
 ## Chapter tasks
 
