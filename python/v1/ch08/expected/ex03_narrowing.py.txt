@@ -1,0 +1,5 @@
+None -> missing
+True -> yes
+850 -> 850
+0.85 -> 0.85
+'REI60' -> REI60
