@@ -1,0 +1,20 @@
+{
+  "schema": "ifc-auditor/1",
+  "project": "Small office, Kadıköy",
+  "elements": [
+    {"id": "W1", "type": "IfcWall", "storey": "L00",
+     "pset": {"FireRating": "REI60", "IsExternal": true}},
+    {"id": "W2", "type": "IfcWall", "storey": "L00",
+     "pset": {"IsExternal": false}},
+    {"id": "D1", "type": "IfcDoor", "storey": "L00",
+     "pset": {"FireRating": "EI30", "Width": 850}},
+    {"id": "D2", "type": "IfcDoor", "storey": "l01 ",
+     "pset": {"FireRating": "EI30", "Width": 1000}},
+    {"id": "S1", "type": "IfcSlab", "storey": "L01",
+     "pset": {"FireRating": "REI90"}},
+    {"id": "C1", "type": "IfcColumn", "storey": "L01"},
+    {"id": "D3", "type": "IfcDoor", "storey": "",
+     "pset": {"FireRating": "EI30"}},
+    {"type": "IfcWindow", "storey": "L01"}
+  ]
+}

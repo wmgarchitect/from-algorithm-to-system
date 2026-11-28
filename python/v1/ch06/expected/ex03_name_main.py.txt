@@ -1,0 +1,4 @@
+areas: __name__ is 'areas'
+imported, area is 14.4
+areas: __name__ is '__main__'
+demo: 21.0
