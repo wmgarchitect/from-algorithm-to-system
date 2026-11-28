@@ -1,0 +1,5 @@
+L00 0
+L03 3
+L12 12
+error: not a storey name: 'Level 3'
+error: not a storey name: 'B1'

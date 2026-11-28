@@ -1,0 +1,5 @@
+InvalidElement | W7: missing type; storey is not text
+W7 ['missing type', 'storey is not text']
+True
+True
+False

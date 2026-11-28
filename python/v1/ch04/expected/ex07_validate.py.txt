@@ -1,0 +1,4 @@
+ok: {'id': 'D1', 'width': 900}
+invalid: width must be whole mm, got '900'
+invalid: missing id; width must be positive, got -10
+invalid: width must be whole mm, got True

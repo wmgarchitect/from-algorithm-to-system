@@ -1,0 +1,8 @@
+first call
+  else: found 900
+  finally: always runs
+result: 900
+second call
+  except: no Width
+  finally: always runs
+result: None

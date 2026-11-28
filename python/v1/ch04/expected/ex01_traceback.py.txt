@@ -1,0 +1,12 @@
+W1 REI60
+Traceback (most recent call last):
+  File ".../ch04/ex01_traceback.py", line 18, in <module>
+    report(model)
+    ~~~~~~^^^^^^^
+  File ".../ch04/ex01_traceback.py", line 10, in report
+    print(element["id"], fire_rating(element))
+                         ~~~~~~~~~~~^^^^^^^^^
+  File ".../ch04/ex01_traceback.py", line 5, in fire_rating
+    return element["pset"]["FireRating"]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+KeyError: 'FireRating'

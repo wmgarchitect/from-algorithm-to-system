@@ -1,0 +1,5 @@
+  '850': 850 mm
+' 900 ': 900 mm
+     '': not a whole number
+  '85O': not a whole number
+ '1000': 1000 mm
