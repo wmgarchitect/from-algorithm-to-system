@@ -1,0 +1,5 @@
+out/
+work/
+.mypy_cache/
+.ruff_cache/
+.coverage
