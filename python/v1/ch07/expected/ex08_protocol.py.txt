@@ -1,0 +1,4 @@
+FireRule True
+WidthRule True
+Note False
+str False

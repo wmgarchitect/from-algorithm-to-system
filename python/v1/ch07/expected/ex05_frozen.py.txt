@@ -1,0 +1,5 @@
+FrozenInstanceError: cannot assign to field 'message'
+D1
+2
+Issue(element_id='W2', rule='fire_rating', message='FireRating is empty')
+missing FireRating

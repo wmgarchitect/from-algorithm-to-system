@@ -1,0 +1,4 @@
+Element(id='W1', type='IfcWall', storey='L00', pset={'FireRating': 'REI60'})
+Element(id='D1', type='IfcDoor', storey='', pset={})
+True
+{}

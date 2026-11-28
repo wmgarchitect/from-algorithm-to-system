@@ -1,0 +1,3 @@
+ValueError: mutable default <class 'list'> for field spaces is not allowed: use default_factory
+Level(name='L01', spaces=['R101', 'R102'])
+False

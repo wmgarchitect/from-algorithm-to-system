@@ -1,0 +1,12 @@
+DoorWidthRule(min_width=1000, id='exit_door')
+6 issue(s)
+  door_width: 2
+  exit_door: 2
+  external_u_value: 1
+  invalid_element: 1
+- #7: missing id
+- D1: Width 850 below 900
+- D1: Width 850 below 1000
+- D3: missing Width
+- D3: missing Width
+- W1: external wall without UValue

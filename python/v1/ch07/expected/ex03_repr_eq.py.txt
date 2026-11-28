@@ -1,0 +1,4 @@
+False
+<__main__.Grid
+True
+[GridLine('A', 0.0), GridLine('B', 7.2)]
