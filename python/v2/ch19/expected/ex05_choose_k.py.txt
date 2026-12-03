@@ -1,0 +1,6 @@
+k= 1:  87.5% of 48 panels right
+k= 3:  93.8% of 48 panels right
+k= 5:  93.8% of 48 panels right
+k= 9:  95.8% of 48 panels right
+k=15:  93.8% of 48 panels right
+choose k = 9

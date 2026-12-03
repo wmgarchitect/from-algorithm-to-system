@@ -1,0 +1,3 @@
+raw:    ['Kitchen', 'Kitchen', 'Kitchen'] -> Kitchen
+scaled: ['Bath', 'Bath', 'Bath'] -> Bath
+ranges: [(3.0, 29.0), (0, 4), (0, 4), (1, 4)]

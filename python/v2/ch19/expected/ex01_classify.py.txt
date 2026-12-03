@@ -1,0 +1,6 @@
+Kitchen  (10.0, 1, 2, 2)  distance 1.41
+Bedroom  (11.5, 1, 0, 1)  distance 1.50
+Kitchen  (12.0, 2, 2, 1)  distance 2.00
+k=1: Kitchen
+k=3: Kitchen
+k=5: Kitchen
