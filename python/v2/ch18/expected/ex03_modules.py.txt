@@ -1,0 +1,5 @@
+7200: greedy 1500+1500+1500+1500+1200; best 1500+1500+1500+1500+1200
+4800: greedy none; best 1500+1500+900+900
+3300: greedy none; best 1500+900+900
+2700: greedy 1500+1200; best 1500+1200
+1000: greedy none; best none

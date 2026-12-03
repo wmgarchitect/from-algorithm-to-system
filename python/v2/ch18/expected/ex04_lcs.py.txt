@@ -1,0 +1,9 @@
+       W  N  D  W
+    0  0  0  0  0
+ W  0  1  1  1  1
+ I  0  1  1  1  1
+ N  0  1  2  2  2
+ D  0  1  2  3  3
+ O  0  1  2  3  3
+ W  0  1  2  3  4
+common: WNDW length 4
