@@ -1,0 +1,5 @@
+input           selection  insertion
+sorted            499,500        999
+nearly sorted     499,500      1,009
+shuffled          499,500    245,922
+reversed          499,500    499,500

@@ -1,0 +1,4 @@
+pivot     sorted  shuffled  all equal
+first        511        18        511
+middle         9        17        511
+random        18        17        511

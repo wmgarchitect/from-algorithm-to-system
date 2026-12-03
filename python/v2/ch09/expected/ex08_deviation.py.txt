@@ -1,0 +1,7 @@
+  8.6 %  Bedroom 2  CHECK
+  8.3 %  Living     CHECK
+  8.0 %  Bath       CHECK
+  6.7 %  Kitchen    CHECK
+  2.5 %  Bedroom 1  OK
+  2.5 %  Hall       OK
+['Bath', 'Bedroom 2', 'Kitchen', 'Living', 'Bedroom 1', 'Hall']

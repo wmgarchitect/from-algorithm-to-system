@@ -1,0 +1,5 @@
+glass    1500 mm  x1   3.0 m  P-03
+glass    1200 mm  x3   8.4 m  P-01 P-04 P-07
+louvre    600 mm  x1   3.0 m  P-05
+solid    1500 mm  x1   3.0 m  P-08
+solid     900 mm  x2   5.4 m  P-02 P-06

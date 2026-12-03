@@ -1,0 +1,4 @@
+  1440 x 600, strip left: 240
+  600 x 240, strip left: 120
+  240 x 120, strip left: 0
+120 cm
