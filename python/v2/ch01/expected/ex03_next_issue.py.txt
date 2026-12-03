@@ -1,0 +1,3 @@
+stack    -> Slab S-04: Description is empty
+queue    -> Wall W-031: IsExternal is missing
+priority -> Door D-12: FireRating is missing
