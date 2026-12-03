@@ -1,0 +1,5 @@
+True
+['Rev D', 'Rev C', 'Rev A']
+['Rev C', 'Rev A']
+['Rev C']
+error: Rev X not in list

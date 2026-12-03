@@ -1,0 +1,9 @@
+['B1', 'GF', 'L1', 'M1', 'L2', 'L3', 'Roof']
+  B1 -> GF    3.6 m
+  GF -> L1    4.5 m
+  L1 -> M1    1.8 m  below 2.4 m
+  M1 -> L2    1.8 m  below 2.4 m
+  L2 -> L3    3.6 m
+  L3 -> Roof  3.6 m
+['Roof', 'L3', 'L2', 'M1', 'L1', 'GF', 'B1']
+[]

@@ -1,0 +1,5 @@
+done: A                      rest: B -> C -> D
+done: B -> A                 rest: C -> D
+done: C -> B -> A            rest: D
+done: D -> C -> B -> A       rest: (empty)
+D -> C -> B -> A

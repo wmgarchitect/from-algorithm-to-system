@@ -1,0 +1,4 @@
+d9 ['Door D-17', 'Room 204', 'Level 2', 'Block A']
+b1 ['Block A']
+w3 error: missing element s5
+x1 error: loop at x1
