@@ -1,0 +1,11 @@
+           0 1 2 3 4 5 6 7
+0 Balcony  0 0 0 0 0 0 0 1
+1 Bath     0 0 0 0 0 1 0 0
+2 Bed 1    0 0 0 1 0 1 0 0
+3 Bed 2    0 0 1 0 0 0 0 0
+4 Entry    0 0 0 0 0 1 0 0
+5 Hall     0 1 1 0 1 0 1 1
+6 Kitchen  0 0 0 0 0 1 0 1
+7 Living   1 0 0 0 0 1 1 0
+Kitchen-Living door: 1
+16 of 64 cells used; density 0.29

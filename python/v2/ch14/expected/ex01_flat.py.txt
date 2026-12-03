@@ -1,0 +1,10 @@
+8 rooms, 8 doors
+Balcony  degree 1: ['Living']
+Bath     degree 1: ['Hall']
+Bed 1    degree 2: ['Bed 2', 'Hall']
+Bed 2    degree 1: ['Bed 1']
+Entry    degree 1: ['Hall']
+Hall     degree 5: ['Bath', 'Bed 1', 'Entry', 'Kitchen', 'Living']
+Kitchen  degree 2: ['Hall', 'Living']
+Living   degree 3: ['Balcony', 'Hall', 'Kitchen']
+sum of degrees 16 = 2 x doors

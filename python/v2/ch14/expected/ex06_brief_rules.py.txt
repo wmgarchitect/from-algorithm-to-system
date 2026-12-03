@@ -1,0 +1,3 @@
+MISSING   Bed 2 - Hall
+TOO OPEN  Bed 1: 2 doors, limit 1: ['Bed 2', 'Hall']
+rules checked: 10

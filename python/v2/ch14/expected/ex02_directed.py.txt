@@ -1,0 +1,3 @@
+can start at once: ['excavate', 'services']
+nothing depends on: ['fit-out']
+fit-out waits for 3 tasks; frame unlocks ['facade', 'roof']

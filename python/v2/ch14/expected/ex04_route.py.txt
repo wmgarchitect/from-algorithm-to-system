@@ -1,0 +1,6 @@
+Entry > Hall > Living > Balcony
+    a path
+Bed 2 > Bed 1 > Hall > Kitchen > Living > Hall
+    a walk: it passes a room twice
+Bath > Kitchen
+    no door between Bath and Kitchen
