@@ -1,0 +1,6 @@
+3 duplicate GUID
+2 door without fire rating
+2 space without number
+1 wall without type
+three worst: ['Living', 'Bed 2', 'Kitchen']
+['08:05', '08:10', '08:50', '09:00', '09:40']

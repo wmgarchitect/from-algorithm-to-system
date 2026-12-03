@@ -1,0 +1,4 @@
+n=  1,023: pushes     8,194 swaps, bottom-up   1,013 swaps
+n= 16,383: pushes   196,610 swaps, bottom-up  16,369 swaps
+n=131,071: pushes 1,966,082 swaps, bottom-up 131,054 swaps
+[0, 1, 2, 3, 4]

@@ -1,0 +1,10 @@
+Lobby     M1:   0 to  40
+Facade N  M2:   0 to  25
+Atrium    M3:   0 to  60
+Roof      M2:  25 to  40
+Facade S  M1:  40 to  65
+Stair     M2:  40 to  50
+Section   M2:  50 to  80
+in arrival order, done at 80
+longest first, done at 70
+lower bound 68.3

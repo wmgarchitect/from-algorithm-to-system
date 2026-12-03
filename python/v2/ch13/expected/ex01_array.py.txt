@@ -1,0 +1,5 @@
+array: [1, 3, 2, 7, 5, 9, 8]
+level 0: [1]
+level 1: [3, 2]
+level 2: [7, 5, 9, 8]
+a[1] = 3: parent a[0], children a[3] and a[4]
