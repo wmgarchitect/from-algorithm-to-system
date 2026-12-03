@@ -1,0 +1,3 @@
+{'panel': 'P-01', 'width': 0}
+{'panel': 'P-01', 'width': 0}
+error: pop from an empty stack

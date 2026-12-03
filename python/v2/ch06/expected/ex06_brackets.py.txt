@@ -1,0 +1,6 @@
+'{0;1}'                      True
+'(a + b) * [c - {d / 2}]'    True
+''                           True
+'{0;(1}'                     False
+'((a)'                       False
+')('                         False
