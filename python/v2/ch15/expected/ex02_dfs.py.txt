@@ -1,0 +1,2 @@
+depth first:   Entry, Hall, Bath, Bed 1, Bed 2, Kitchen, Living, Balcony
+breadth first: Entry, Hall, Bath, Bed 1, Kitchen, Living, Bed 2, Balcony

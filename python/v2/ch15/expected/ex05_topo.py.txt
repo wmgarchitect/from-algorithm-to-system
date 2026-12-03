@@ -1,0 +1,2 @@
+excavate > services > footings > slab > frame > roof > facade > fit-out
+cycle: ['facade', 'fit-out', 'frame', 'roof'] can never start

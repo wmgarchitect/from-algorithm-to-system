@@ -1,0 +1,9 @@
+Entry    doors 0, reached from None
+Hall     doors 1, reached from Entry
+Bath     doors 2, reached from Hall
+Bed 1    doors 2, reached from Hall
+Kitchen  doors 2, reached from Hall
+Living   doors 2, reached from Hall
+Bed 2    doors 3, reached from Bed 1
+Balcony  doors 3, reached from Living
+Entry > Hall > Living > Balcony

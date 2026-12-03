@@ -1,0 +1,4 @@
+Riser       NO WAY OUT
+Server      NO WAY OUT
+Vault       4 doors: Vault > Archive > Meeting > Corridor 2 > Stair B
+11 of 14 spaces within 3 doors of a stair
