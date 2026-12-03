@@ -1,0 +1,10 @@
+villa, n = 2,000
+  missing property  O(n)                 0.000 s
+  duplicates, pairs O(n^2)               0.200 s
+  lookups, scan     O(m n)               0.100 s
+  lookups, sorted   O((n+m) log n)       0.003 s
+hospital, n = 150,000
+  missing property  O(n)                 0.015 s
+  duplicates, pairs O(n^2)            1124.993 s
+  lookups, scan     O(m n)               7.500 s
+  lookups, sorted   O((n+m) log n)       0.259 s

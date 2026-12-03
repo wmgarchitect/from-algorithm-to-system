@@ -1,0 +1,2 @@
+m =     1,000: total     2,023, worst     513, average 2.023
+m = 1,000,000: total 2,048,575, worst 524,289, average 2.049
