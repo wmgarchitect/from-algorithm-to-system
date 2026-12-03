@@ -1,0 +1,3 @@
+after checking: 285 512 511
+after fixing:   15 32 751
+reserved:       285 512 0

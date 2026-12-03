@@ -1,0 +1,2 @@
+shrink at one half:    (32000, 16)
+shrink at one quarter: (16, 32)

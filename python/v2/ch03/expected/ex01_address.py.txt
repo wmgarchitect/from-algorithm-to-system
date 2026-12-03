@@ -1,0 +1,5 @@
+panel         0: address 4,000
+panel         1: address 4,008
+panel         5: address 4,040
+panel        11: address 4,088
+panel 1,000,000: address 8,004,000
