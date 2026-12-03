@@ -1,0 +1,2 @@
+3 0
+RecursionError: maximum recursion depth exceeded

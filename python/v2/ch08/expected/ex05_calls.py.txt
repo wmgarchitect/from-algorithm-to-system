@@ -1,0 +1,5 @@
+n= 5  ways=        8  calls=       15
+n=10  ways=       89  calls=      177
+n=20  ways=   10,946  calls=   21,891
+n=30  ways=1,346,269  calls=2,692,537
+1346269 31

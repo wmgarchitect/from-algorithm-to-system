@@ -1,0 +1,11 @@
+Building Block A             264.9 m2
+  Storey L01                 124.7 m2
+    Space Flat 1A             62.5 m2
+    Space Flat 1B             48.0 m2
+    Space Stair 1             14.2 m2
+  Storey L02                 124.7 m2
+    Space Flat 2A             62.5 m2
+    Space Flat 2B             48.0 m2
+    Space Stair 1             14.2 m2
+  Storey Roof                 15.5 m2
+    Space Plant room          15.5 m2
