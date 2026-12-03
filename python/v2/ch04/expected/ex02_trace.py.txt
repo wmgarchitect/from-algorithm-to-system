@@ -1,0 +1,10 @@
+low  0  mid  5  high 10  value 312
+low  6  mid  8  high 10  value 502
+low  6  mid  6  high  7  value 404
+low  7  mid  7  high  7  value 415
+found at 7
+low  0  mid  5  high 10  value 312
+low  0  mid  2  high  4  value 205
+low  3  mid  3  high  4  value 207
+low  4  mid  4  high  4  value 301
+found at None

@@ -1,0 +1,5 @@
+[1, 3, 5, 5, 5, 8, 9]
+find(5): 3
+first 5: 2  after last 5: 5
+how many 5s: 3
+where 4 would go: 2

@@ -1,0 +1,7 @@
+11429 150000 100000
+ 100007: scan  4,288, binary  12
+ 123456: scan 11,429, binary  14
+ 179995: scan  4,286, binary  14
+ 150000: scan      1, binary  13
+  99999: scan 11,429, binary  13
+total:   scan 31,433, binary  66
