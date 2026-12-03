@@ -1,0 +1,6 @@
+breadth first: site, Block A, Block B, A-L0, A-L1, B-L0, Lobby,
+Shop, Flat 1, Flat 2, Hall
+pre-order: site, Block A, A-L0, Lobby, Shop, A-L1, Flat 1, Flat 2,
+Block B, B-L0, Hall
+post-order: Lobby, Shop, A-L0, Flat 1, Flat 2, A-L1, Block A, Hall,
+B-L0, Block B, site

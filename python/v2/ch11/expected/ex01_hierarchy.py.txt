@@ -1,0 +1,4 @@
+root: site
+leaves: ['Lobby', 'Shop', 'Flat 1', 'Flat 2', 'Hall']
+children of Block A: ['A-L0', 'A-L1']
+depth of Flat 2: 3

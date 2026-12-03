@@ -1,0 +1,2 @@
+shuffled  height    21, average search    12.0
+sorted    height  1023, average search   512.0

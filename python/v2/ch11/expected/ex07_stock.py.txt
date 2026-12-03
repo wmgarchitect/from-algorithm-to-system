@@ -1,0 +1,7 @@
+P-01  1150 <- 1200  offcut   50
+P-02  1450 <- 1500  offcut   50
+P-03  1180 <- 1200  offcut   20
+P-04  1190 <- 1500  offcut  310
+P-05  2500: no sheet wide enough
+P-06  1600 <- 1800  offcut  200
+sheet widths left: [1500, 2400]  total offcut: 630 mm
