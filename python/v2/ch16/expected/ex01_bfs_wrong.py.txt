@@ -1,0 +1,2 @@
+fewest doors: Office > Corridor W > Lobby > Stair = 25.0 m
+shortest walk: Office > Meeting > Copy > Kitchen > Stair = 13.0 m

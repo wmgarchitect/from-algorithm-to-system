@@ -1,0 +1,2 @@
+Dijkstra  route 19 steps, cells settled 123
+A*        route 19 steps, cells settled  55

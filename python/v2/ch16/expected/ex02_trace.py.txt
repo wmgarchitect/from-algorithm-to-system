@@ -1,0 +1,9 @@
+settle Office     at    0 m  Corridor W=4, Meeting=3
+settle Meeting    at    3 m  Copy=6
+settle Corridor W at    4 m  Lobby=22, Toilets=10
+settle Copy       at    6 m  Kitchen=9
+settle Kitchen    at    9 m  Stair=13
+settle Toilets    at   10 m
+settle Stair      at   13 m  Lobby=16
+settle Lobby      at   16 m
+  skip Lobby at 22.0: already settled
