@@ -1,0 +1,7 @@
+['S1', 'S2', 'S3', 'S4', 'S5'] front 0 rear 0 size 5
+S1 S2
+[None, None, 'S3', 'S4', 'S5'] front 2 rear 0 size 3
+['S6', 'S7', 'S3', 'S4', 'S5'] front 2 rear 2 size 5
+error: queue is full
+['S3', 'S4', 'S5', 'S6', 'S7']
+[None, None, None, None, None] front 2 rear 2 size 0
