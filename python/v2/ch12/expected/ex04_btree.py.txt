@@ -1,0 +1,4 @@
+   2 children per node: 20 levels to read
+  16 children per node:  5 levels to read
+ 100 children per node:  3 levels to read
+ 500 children per node:  3 levels to read

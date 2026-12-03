@@ -1,0 +1,6 @@
+insert 10: 10
+insert 20: (. 10 20)
+insert 30: (10 20 30)                   rotate_left(10)
+insert 40: (10 20 (. 30 40))
+insert 50: (10 20 (30 40 50))           rotate_left(30)
+insert 25: ((10 20 25) 30 (. 40 50))    rotate_right(40), rotate_left(20)
