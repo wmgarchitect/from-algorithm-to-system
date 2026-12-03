@@ -1,0 +1,7 @@
+# id;clear width mm;fire rating;storey
+D-001;910;;Ground
+D-002;760;;Ground
+D-003;880;EI30;Ground
+D-101;910;EI60;Level 1
+D-102;820;;Level 1
+D-103;950;EI30;

@@ -13,23 +13,25 @@ every chapter has tests that prove the printed output is the real output.
 | Volume | Topic | Language | Status |
 |---|---|---|---|
 | 1 | Python and the craft | Python | Chapters 1.1 to 1.15 |
-| 2 | Data and algorithms | Python | Planned |
-| 3 | Software design | Python | Planned |
+| 2 | Data and algorithms | Python | Chapters 2.1 to 2.19 |
+| 3 | Software design | Python | In progress: 3.1 |
 | 4 | Geometry and computational design | Python, C# | Planned |
 | 5 | BIM and AEC data | Python | Planned |
 | 6 | C# and .NET for AEC tools | C# | Planned |
 | 7 | AI applications | Python | Planned |
 | 8 | Case studies in real code | Python, C# | Planned |
 
-The project that runs through the whole book is `ifc-auditor`, a model
-checker that starts as a list of dictionaries in chapter 1.1 and ends
-reading real IFC models and checking IDS requirements in Volume 5.
+Volume 1 builds one small teaching tool, `ifc-auditor`, a step per
+chapter. From Volume 2 on, every chapter applies its subject to an
+architectural case of its own; no project runs through the book.
 
 ## Layout
 
 ```
 python/v1/ch01/ ... ch15/   one folder per chapter: examples, the
                             ifc-auditor step, the chapter task
+python/v2/ch01/ ... ch19/   examples and the chapter task
+python/v3/ch01/ ...         examples and the chapter task
   tests/                    tests for the examples, the auditor and the task
 csharp/                     C# volumes, later
 ```

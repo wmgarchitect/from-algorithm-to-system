@@ -1,0 +1,6 @@
+scale_text   calculation  
+revision     action       uses settings
+sheet_title  action       calls revision
+checked      calculation  
+note         action       uses log
+save_titles  action       calls open

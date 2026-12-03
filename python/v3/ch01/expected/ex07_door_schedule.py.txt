@@ -1,0 +1,7 @@
+Ground   3 doors
+Level 1  2 doors
+(none)   1 door
+D-002: too narrow (760 < 800)
+D-003: fire door too narrow (880 < 900)
+D-103: no storey
+3 issues

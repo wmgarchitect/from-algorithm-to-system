@@ -1,0 +1,7 @@
+B-04: room below minimum area
+B-07: no window
+K-01: room below minimum area
+B-07: door too narrow
+L-02: room below minimum area
+[('room below minimum area', 3), ('no window', 1)]
+True
