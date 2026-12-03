@@ -1,0 +1,4 @@
+[('A-WALL', 3), ('0', 2)]
+not in standard: ['0', 'Layer1', 'walls2']
+standard, unused: ['A-GLAZ']
+repeated handles: ['e2']

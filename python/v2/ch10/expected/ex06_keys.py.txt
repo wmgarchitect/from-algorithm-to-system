@@ -1,0 +1,4 @@
+column C2
+TypeError: unhashable type: 'list'
+True True
+False False 1

@@ -1,0 +1,6 @@
+A-12   sum  209   poly    1981229
+A-21   sum  209   poly    1981259
+W-101  sum  278   poly   81735548
+W-110  sum  278   poly   81735578
+sum   buckets used   33, longest chain  72
+poly  buckets used  475, longest chain   9

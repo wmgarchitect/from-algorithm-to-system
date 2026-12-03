@@ -1,0 +1,8 @@
+A-01: home  9, probes 1
+A-02: home 10, probes 1
+B-01: home  1, probes 1
+A-12: home  8, probes 1
+C-07: home 10, probes 2
+A-03: home  0, probes 3
+B-02: home  2, probes 2
+['C-07', 'B-01', 'A-03', 'B-02', None, None, None, None, 'A-12', 'A-01', 'A-02']
