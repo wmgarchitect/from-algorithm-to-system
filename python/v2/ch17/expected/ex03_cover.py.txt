@@ -1,0 +1,2 @@
+greedy: ['general', 'access', 'fire']
+best:   ['access', 'fire']

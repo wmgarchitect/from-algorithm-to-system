@@ -1,0 +1,2 @@
+greedy: ['Gym', 'Cafe'] 70 m2, value 81
+best:   ['Library', 'Studio'] 100 m2, value 110

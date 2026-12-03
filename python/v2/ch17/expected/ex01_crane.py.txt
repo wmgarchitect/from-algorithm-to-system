@@ -1,0 +1,3 @@
+earliest start  4: steel, formwork, plant, cleanup
+shortest        4: precast, concrete test, plant, cleanup
+earliest finish 5: precast, glazing, formwork, plant, cleanup
