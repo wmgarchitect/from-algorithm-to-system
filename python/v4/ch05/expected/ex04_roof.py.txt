@@ -1,0 +1,14 @@
+||||||||||.|xxx
+|||++|||||.xxxx
+||++++|||||xxxx
+||++++||||||xxx
+|++++++|||||xxx
+|++++++|||||xxx
+||++++||||||xxx
+||++++|||||xxxx
+|||++|||||.xxxx
+||||||||||.|xxx
+flat             4 of 150 panels
+single curved   80 of 150 panels
+dome            32 of 150 panels
+saddle          34 of 150 panels

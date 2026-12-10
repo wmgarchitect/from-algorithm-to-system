@@ -1,0 +1,3 @@
+cone      ruled, K = +0.00000: developable
+hypar     ruled, K = -0.02778: not developable
+helicoid  ruled, K = -0.05760: not developable
