@@ -1,0 +1,4 @@
+modularity       pass []
+maintainability  pass []
+performance      pass under 0.5 s
+edge, contrast   FAIL ['csv']

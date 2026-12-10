@@ -1,0 +1,23 @@
+# ADR-0005: Where the room checker runs
+
+Date: 2026-12-10
+Status: Proposed
+
+## Context
+Weights agreed with the design team: deployability 3, latency 4,
+testability 3, cost 2, availability 2.
+
+| Option | deploy | latency | test | cost | avail | Total |
+|---|---|---|---|---|---|---|
+| pyRevit button | 2 | 5 | 3 | 5 | 3 | 51 |
+| web service | 5 | 2 | 5 | 2 | 4 | 50 |
+| nightly batch | 4 | 1 | 4 | 4 | 5 | 46 |
+
+## Decision
+pyRevit button, ahead of web service: 51 to 50.
+
+## Consequences
+The margin is small. The winner changes if a single weight changes:
+deployability to 4, latency to 3, testability to 4, cost to 1,
+availability to 4. Review this decision when any of these priorities
+moves.

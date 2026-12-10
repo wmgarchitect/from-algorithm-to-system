@@ -1,0 +1,4 @@
+Superseded by ADR-0003   ADR-0001: Run the room checker as a nightly batch
+Accepted                 ADR-0002: Keep the room standard in a TOML file
+Accepted                 ADR-0003: Run the room checker as a pyRevit button
+Proposed                 ADR-0004: Offer the checker as a web service

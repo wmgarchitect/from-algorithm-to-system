@@ -1,0 +1,8 @@
+pyRevit button  51
+web service     50
+nightly batch   46
+deployability  weight 3: winner changes at 4 to web service
+latency        weight 4: winner changes at 3 to web service
+testability    weight 3: winner changes at 4 to web service
+cost           weight 2: winner changes at 1 to web service
+availability   weight 2: winner changes at 4 to web service
