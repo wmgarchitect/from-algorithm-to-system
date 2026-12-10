@@ -1,0 +1,6 @@
+{"columns": [[0, 0], [6, 0], [0, 6], [6, 6]], "slab": {"width": 6, "depth": 6}}
+True
+{"area": NaN}
+refused with allow_nan=False
+nan False
+True True

@@ -1,0 +1,5 @@
+one bay                          144 cells      0.000 s
+a floor                       38,400 cells      0.461 s
+at the cell limit            250,000 cells     12.500 s
+a typo: cell 0.001     2,400,000,000 cells        0.3 days
+a site in mm          38,400,000,000 cells        5.3 days

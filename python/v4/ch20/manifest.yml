@@ -1,0 +1,13 @@
+---
+name: tributary-areas
+version: 1.2.0
+authors:
+- Your Name
+description: >
+  Tributary areas of columns on a rectangular slab, as a
+  Grasshopper component.
+url: https://example.com/tributary-areas
+keywords:
+- structure
+- columns
+- tributary
