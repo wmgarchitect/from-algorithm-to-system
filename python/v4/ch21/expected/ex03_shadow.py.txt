@@ -1,0 +1,4 @@
+21 Jun noon, sun at 72.4 deg: sun, sun, sun
+21 Mar noon, sun at 48.6 deg: shade, sun, sun
+21 Dec noon, sun at 25.6 deg: shade, shade, sun
+points: 1 m north of the wall, 4 m north, 8 m north

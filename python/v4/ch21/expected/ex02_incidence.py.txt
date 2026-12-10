@@ -1,0 +1,8 @@
+21 Jun
+  09:00 sun 48.6 deg,  877 W/m2 normal; S E W roof:   110   569     0   659
+  12:00 sun 72.4 deg,  936 W/m2 normal; S E W roof:   282     0     0   892
+21 Dec
+  09:00 sun 13.2 deg,  513 W/m2 normal; S E W roof:   372   333     0   117
+  12:00 sun 25.6 deg,  720 W/m2 normal; S E W roof:   650     0     0   311
+incidence on the south wall at noon in June: 72.4 deg
+incidence on the south wall at noon in December: 25.6 deg
