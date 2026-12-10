@@ -1,0 +1,5 @@
+['1', '2', '3', '4', '5', 'A', 'B', 'C'] ["start 'Create structural grid'", 'commit']
+2 XYZ(X=24.606299212598422, Y=-4.921259842519685, Z=0)
+7.5 m
+ValueError: curve length is too short
+0 grids left; ["start 'Create structural grid'", 'rollback']
