@@ -1,0 +1,11 @@
+1106 vertices, 2208 triangles
+rib at x = -3.2 m: profile  7.96 m
+rib at x = -2.4 m: profile 10.79 m
+rib at x = -1.6 m: profile 11.83 m
+rib at x = -0.8 m: profile 11.98 m
+rib at x = +0.0 m: profile 11.50 m
+rib at x = +0.8 m: profile 10.40 m
+rib at x = +1.6 m: profile  9.10 m
+rib at x = +2.4 m: profile  7.95 m
+rib at x = +3.2 m: profile  6.63 m
+profile to cut, x ribs: 88.1 m

@@ -1,0 +1,2 @@
+(2.355086, 1.415780)  distance from centre 3.000000000
+(7.401169, 1.798440)  distance from centre 3.000000000

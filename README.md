@@ -15,7 +15,7 @@ every chapter has tests that prove the printed output is the real output.
 | 1 | Python and the craft | Python | Chapters 1.1 to 1.15 |
 | 2 | Data and algorithms | Python | Chapters 2.1 to 2.19 |
 | 3 | Software design | Python | Chapters 3.1 to 3.16 |
-| 4 | Geometry and computational design | Python, C# | In progress: 4.1 to 4.9 |
+| 4 | Geometry and computational design | Python, C# | In progress: 4.1 to 4.10 |
 | 5 | BIM and AEC data | Python | Planned |
 | 6 | C# and .NET for AEC tools | C# | Planned |
 | 7 | AI applications | Python | Planned |
