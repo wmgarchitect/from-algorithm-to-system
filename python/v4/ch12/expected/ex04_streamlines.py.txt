@@ -1,0 +1,6 @@
+  20 steps, Euler: misses by 7.97e+00 m
+  20 steps, RK4  : misses by 2.55e-03 m
+ 100 steps, Euler: misses by 1.09e+00 m
+ 100 steps, RK4  : misses by 4.08e-06 m
+ 500 steps, Euler: misses by 2.01e-01 m
+ 500 steps, RK4  : misses by 6.53e-09 m

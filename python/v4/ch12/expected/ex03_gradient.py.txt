@@ -1,0 +1,4 @@
+(10, 10): height 0.87 m, slope 16.8 %, uphill bearing  48.0
+(20, 10): height 2.48 m, slope 38.0 %, uphill bearing   0.0
+(20, 15): height 3.75 m, slope  5.0 %, uphill bearing   0.0
+(26, 18): height 2.32 m, slope 29.8 %, uphill bearing 252.1
