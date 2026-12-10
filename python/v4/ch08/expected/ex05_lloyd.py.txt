@@ -1,0 +1,4 @@
+step  0: cells from   5.7 to 163.6 m2
+step  4: cells from  28.2 to  93.0 m2
+step  8: cells from  35.4 to  85.5 m2
+step 12: cells from  36.7 to  77.6 m2

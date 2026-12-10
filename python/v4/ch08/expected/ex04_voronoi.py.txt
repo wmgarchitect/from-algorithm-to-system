@@ -1,0 +1,6 @@
+site (5, 5): 4-sided cell,  104.4 m2
+site (15, 4): 5-sided cell,  102.6 m2
+site (25, 6): 4-sided cell,  109.3 m2
+site (8, 15): 5-sided cell,  144.7 m2
+site (22, 15): 5-sided cell,  139.0 m2
+cells add up to 600.0 m2, the box is 600.0

@@ -1,0 +1,4 @@
+circle through a, b, c: centre (3.00, 1.81), radius 3.51
+d inside it: True
+diagonal a-c: smallest angle 17.1 deg
+diagonal b-d: smallest angle 19.7 deg

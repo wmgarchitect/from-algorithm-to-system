@@ -1,0 +1,2 @@
+6 corners -> 4 triangles: [(0, 1, 2), (0, 2, 3), (5, 0, 3), (3, 4, 5)]
+triangles add up to 36.0 m2; the room is 36.0 m2
