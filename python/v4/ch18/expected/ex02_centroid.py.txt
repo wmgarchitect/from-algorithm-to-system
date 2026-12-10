@@ -1,0 +1,4 @@
+area 18.0 m2
+area centroid   (2.333, 1.833)
+vertex average  (2.667, 2.333)
+with 5 more points: centroid (2.333, 1.833), average (2.818, 1.273)

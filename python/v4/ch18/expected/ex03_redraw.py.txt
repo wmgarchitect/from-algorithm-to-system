@@ -1,0 +1,6 @@
+   50 tags, add_each_and_redraw     50 redraws ~   1.00 s
+   50 tags, add_all_then_redraw      1 redraws ~   0.02 s
+  500 tags, add_each_and_redraw    500 redraws ~  10.00 s
+  500 tags, add_all_then_redraw      1 redraws ~   0.02 s
+ 5000 tags, add_each_and_redraw   5000 redraws ~ 100.00 s
+ 5000 tags, add_all_then_redraw      1 redraws ~   0.02 s
