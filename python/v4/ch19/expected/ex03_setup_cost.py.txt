@@ -1,0 +1,3 @@
+item access: index built 500 times, 1,000,000 entries made
+list access: index built 1 time, 2,000 entries made
+same codes: True ['S0000', 'S0003', 'S0006']
