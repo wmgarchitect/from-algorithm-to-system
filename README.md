@@ -15,7 +15,7 @@ every chapter has tests that prove the printed output is the real output.
 | 1 | Python and the craft | Python | Chapters 1.1 to 1.15 |
 | 2 | Data and algorithms | Python | Chapters 2.1 to 2.19 |
 | 3 | Software design | Python | Chapters 3.1 to 3.16 |
-| 4 | Geometry and computational design | Python, C# | Planned |
+| 4 | Geometry and computational design | Python, C# | In progress: 4.1 to 4.1 |
 | 5 | BIM and AEC data | Python | Planned |
 | 6 | C# and .NET for AEC tools | C# | Planned |
 | 7 | AI applications | Python | Planned |
@@ -31,7 +31,9 @@ architectural case of its own; no project runs through the book.
 python/v1/ch01/ ... ch15/   one folder per chapter: examples, the
                             ifc-auditor step, the chapter task
 python/v2/ch01/ ... ch19/   examples and the chapter task
-python/v3/ch01/ ...         examples and the chapter task
+python/v3/ch01/ ... ch16/   examples and the chapter task
+python/v4/ch01/ ...         examples and the chapter task;
+                            requirements.txt: numpy, rhino3dm
   tests/                    tests for the examples, the auditor and the task
 csharp/                     C# volumes, later
 ```

@@ -1,0 +1,7 @@
+angle between walls: 53.13 deg
+beam along the grid: 4.95 m
+north  cos = -0.410  in shade
+east   cos = -0.709  in shade
+south  cos = +0.410  lit
+west   cos = +0.709  lit
+roof   cos = +0.574  lit

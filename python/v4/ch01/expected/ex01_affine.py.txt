@@ -1,0 +1,6 @@
+window - door  = V(6, 0, 1.2)
+door + step    = P(10, 0, 1.2)
+halfway        = P(7, 0, 0.6)
+after the move = V(6, 0, 1.2) True
+centre         = P(3, 2, 0)
+door + window  -> unsupported operand type(s) for +: 'Pt' and 'Pt'

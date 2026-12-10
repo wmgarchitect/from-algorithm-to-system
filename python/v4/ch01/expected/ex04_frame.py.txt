@@ -1,0 +1,7 @@
+surveyed corner: 90.30 deg
+x: V(0.848, 0.53, 0)
+y: V(-0.53, 0.848, 0)
+z: V(0, 0, 1)
+frame corner:    90.00 deg
+column, building coordinates: P(26.34, 9.129, 0)
+back on site: P(430, 290, 0)

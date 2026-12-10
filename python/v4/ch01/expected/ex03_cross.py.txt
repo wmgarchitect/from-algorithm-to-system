@@ -1,0 +1,5 @@
+normal: V(0, -0.447, 0.894)
+area:   13.416 m2
+at P(10, 0, 0): left
+at P(10, 8, 0): right
+L-shaped room: 36.0 m2

@@ -1,0 +1,6 @@
+built:    1.0
+mirrored: -1.0
+built     P(2, 3, 4) True
+mirrored  P(2, 3, -4) True
+box w, d, h: 24
+box d, w, h: -24
