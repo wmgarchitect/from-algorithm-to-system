@@ -1,0 +1,4 @@
+[28.0, 11.5, 14.0, None, 9.5]
+['Living', 'Kitchen', 'Bedroom', 'Study']
+63.0
+28.0

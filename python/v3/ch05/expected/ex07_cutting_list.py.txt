@@ -1,0 +1,7 @@
+longer than 4.8 m: ['P-01', 'W-01', 'W-02']
+45x195   4 pcs  17.40 m  4 bars
+45x145   2 pcs  10.20 m  3 bars
+45x95    5 pcs   6.48 m  2 bars
+75x225   1 pcs   6.20 m  2 bars
+{'rafter': 4, 'purlin': 1, 'plate': 2, 'collar': 2, 'nogging': 3}
+11 bars in all

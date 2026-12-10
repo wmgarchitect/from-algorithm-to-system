@@ -1,0 +1,5 @@
+('0', 'A-WALL', 'A-DOOR', 'A-ANNO', 'A-FURN')
+('0', 'A-WALL', 'A-DOOR', 'A-ANNO')
+[5, 5, 5, 4, 5]
+('0', 'A-WALL', 'Defpoints', 'A-DOOR', 'A-ANNO')
+('0', 'WALLS', 'Defpoints', 'doors', 'A-ANNO')
