@@ -1,0 +1,4 @@
+True
+{'name': 'OFFICE 2.03', 'area': 18.46, 'height': 2.84}
+{'name': ' office 2.03 ', 'area': 18.46, 'height': 2.84}
+{'name': 'OFFICE 2.03', 'area': 18.5, 'height': 2.94}

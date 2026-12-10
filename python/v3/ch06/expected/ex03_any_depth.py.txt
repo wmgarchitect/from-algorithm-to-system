@@ -1,0 +1,11 @@
+{'FireRating': 'EI30'}
+{'FireRating': ' ei30 '}
+True
+2
+down [D-07]
+  down [props]
+    down [FireRating]
+      modify ' ei30 '
+    up, copy with [FireRating] replaced
+  up, copy with [props] replaced
+up, copy with [D-07] replaced

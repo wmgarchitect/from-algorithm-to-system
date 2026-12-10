@@ -1,0 +1,6 @@
+storeys/L02/spaces/2.03/name
+storeys/L02/spaces/2.11/name
+storeys/L04/elevation
+1701 nodes in the model; 39 visited
+3 changes; 1701
+True

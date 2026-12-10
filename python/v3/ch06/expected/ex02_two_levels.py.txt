@@ -1,0 +1,4 @@
+True
+{'FireRating': 'EI30', 'IsExternal': False}
+{'FireRating': ' ei30 ', 'IsExternal': False}
+True False
