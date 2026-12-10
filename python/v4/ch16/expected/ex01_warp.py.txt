@@ -1,0 +1,4 @@
+   24 panels of 4.00 m: worst warp  249.4 mm
+   96 panels of 2.00 m: worst warp   62.5 mm
+  384 panels of 1.00 m: worst warp   15.6 mm
+ 1536 panels of 0.50 m: worst warp    3.9 mm

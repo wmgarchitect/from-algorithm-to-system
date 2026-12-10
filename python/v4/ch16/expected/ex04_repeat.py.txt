@@ -1,0 +1,2 @@
+dome: 288 panels, 8 different shapes
+blob: 288 panels, 288 different shapes

@@ -1,0 +1,5 @@
+240 panels of 1.5 m, 565.8 m2 of glass
+  flat        144   60.0 %
+  cold bent    36   15.0 %
+  split        60   25.0 %
+pieces of glass to make: 300
