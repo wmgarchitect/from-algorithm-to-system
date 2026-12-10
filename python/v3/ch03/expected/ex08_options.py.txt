@@ -1,0 +1,4 @@
+baseline   71.0 m2  changed []  shared 6
+A          73.0 m2  changed ['R-02', 'R-05']  shared 4
+B          71.0 m2  changed ['R-01', 'R-05']  shared 4
+baseline untouched: True
