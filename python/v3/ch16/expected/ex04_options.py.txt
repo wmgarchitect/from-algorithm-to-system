@@ -1,0 +1,5 @@
+build in-house      112 h   risk: the author may leave
+adapt open source   191 h   risk: you maintain a fork
+buy a plug-in       263 h   risk: vendor can change or stop
+checklist           429 h   risk: depends on discipline
+do nothing          576 h   risk: the work stays dull

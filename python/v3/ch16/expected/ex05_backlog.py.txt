@@ -1,0 +1,6 @@
+sheet renaming          272 h  pays back in month 5     build
+door schedule check     126 h  pays back in month 6     build
+room data export          3 h  pays back in month 23    marginal
+family name audit       -17 h  never pays back          do not build
+clash report email     -108 h  never pays back          do not build
+view template sync     -172 h  never pays back          do not build

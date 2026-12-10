@@ -1,0 +1,6 @@
+saved per use |   1/month |   4/month |  20/month | 100/month
+     1 min     |       2 h |       8 h |      40 h |     200 h
+     5 min     |      10 h |      40 h |     200 h |    1000 h
+    15 min     |      30 h |     120 h |     600 h |    3000 h
+    30 min     |      60 h |     240 h |    1200 h |    6000 h
+    60 min     |     120 h |     480 h |    2400 h |   12000 h
