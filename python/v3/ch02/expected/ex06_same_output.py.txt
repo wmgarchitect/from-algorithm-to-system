@@ -1,0 +1,2 @@
+7 lines before, 7 after
+same output

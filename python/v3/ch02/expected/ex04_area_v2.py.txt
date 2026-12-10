@@ -1,0 +1,7 @@
+Living FAIL
+Kitchen ok
+Bed 1 FAIL
+Bed 2 ok
+Bath ok
+Failed rooms: 2
+Verdict: REJECT

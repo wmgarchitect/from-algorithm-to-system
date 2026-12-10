@@ -1,0 +1,6 @@
+Bed 1;14.0;1.8;Bedroom
+Bed 2;12.55;1.25;bedroom
+Living;28.0;4.2;living
+Bath;5.0;0.0;bath
+Kitchen;10.0;0.9;kitchen
+Hall;7.5;0.0;circulation

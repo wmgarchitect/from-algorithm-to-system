@@ -1,0 +1,10 @@
+studio   12 units   6.0
+1-bed    20 units  20.0
+2-bed    16 units  16.0
+3-bed     6 units   9.0
+required: 57 spaces
+studio   12 units   6.0
+1-bed    20 units  20.0
+2-bed    16 units  16.0
+3-bed     6 units   9.0
+required: 118 spaces
