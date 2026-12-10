@@ -1,0 +1,5 @@
+generation 1:    2 segments, width   0.00, height   2.00
+generation 2:   10 segments, width   1.73, height   6.00
+generation 3:   38 segments, width   5.20, height  14.00
+generation 4:  130 segments, width  12.85, height  30.00
+generation 5:  422 segments, width  28.82, height  62.00

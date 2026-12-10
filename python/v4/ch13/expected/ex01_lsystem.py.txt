@@ -1,0 +1,6 @@
+step 0:    1 segments,    1 symbols, length 1.000 x
+step 1:    4 segments,    8 symbols, length 1.333 x
+step 2:   16 segments,   36 symbols, length 1.778 x
+step 3:   64 segments,  148 symbols, length 2.370 x
+step 4:  256 segments,  596 symbols, length 3.160 x
+F+F--F+F

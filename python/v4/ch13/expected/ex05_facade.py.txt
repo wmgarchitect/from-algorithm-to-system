@@ -1,0 +1,8 @@
+| A B A C A B |
+| B A B A C A |
+| C B A B A C |
+| B A C A B A |
+| S S S S S S |
+window schedule: {'A': 11, 'B': 8, 'C': 5}
+same seed, same facade: True
+seeds 1 to 20 give 20 different facades

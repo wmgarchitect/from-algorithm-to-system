@@ -1,0 +1,4 @@
+floors: [4.4, 3.73, 3.73, 3.73, 0.8]
+bays:   [1.5, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 1.5]
+one upper bay, across: [0.8, 2.4, 0.8]
+a bay of 3.0 m with 1.5 + 2.4: the parts do not fit the length
