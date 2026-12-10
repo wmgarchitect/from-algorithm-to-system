@@ -1,0 +1,3 @@
+relaxed in 34688 steps: sag 2.9283 m
+catenary of the same length: sag 2.9234 m
+largest gap between chain and catenary: 4.9 mm

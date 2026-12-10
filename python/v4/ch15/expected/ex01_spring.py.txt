@@ -1,0 +1,4 @@
+damping 0.01: settles at z = -1.200004 after 2137 steps
+damping 0.05: settles at z = -1.199997 after 428 steps
+damping  0.2: settles at z = -1.200000 after 695 steps
+Hooke's law: stretch = load / stiffness = 0.2, so z = -1.2

@@ -1,0 +1,3 @@
+funicular arch: rise 2.928 m over 10 m
+parabola     with the same rise: off the funicular by up to 67 mm
+circular arc with the same rise: off the funicular by up to 186 mm
