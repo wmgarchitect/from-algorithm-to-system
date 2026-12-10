@@ -1,0 +1,4 @@
+domain.py        clean
+service.py       clean
+adapters.py      3: imports csv, 4: imports json, 12: calls open, 30: calls open, 36: calls print
+ex01_tangled.py  3: imports csv, 4: imports json, 9: calls open, 11: calls open, 17: calls print, 22: calls print

@@ -1,0 +1,2 @@
+['L02: 2 findings', 'Meeting 2.05: 86 people, needs 2 exits', "Lounge 2.10: unknown use 'lounge'"]
+True

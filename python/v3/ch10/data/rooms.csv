@@ -1,0 +1,7 @@
+name,storey,use,area,exits
+Open office,L02,office,412.0,2
+Meeting 2.04,L02,meeting,64.5,1
+Meeting 2.05,L02,meeting,128.0,1
+Store 2.09,L02,store,22.0,1
+Lounge 2.10,L02,lounge,90.0,1
+Reception,L01,office,80.0,2
