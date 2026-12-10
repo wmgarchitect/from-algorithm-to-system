@@ -1,0 +1,8 @@
+False 0.30000000000000004
+0.1 is stored as 0.10000000000000000555
+next number after         1 is 2.22e-16 further
+next number after      1000 is 1.14e-13 further
+next number after  4.52e+06 is 9.31e-10 further
+next number after     1e+16 is 2 further
+1e16 + 1 == 1e16: True
+0.9999999999999999 False 1.0

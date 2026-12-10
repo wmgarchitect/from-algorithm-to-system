@@ -1,0 +1,3 @@
+raw coordinates:   0.314697
+from first point:  0.314605
+exact (fractions): 0.314605

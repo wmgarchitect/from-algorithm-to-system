@@ -1,0 +1,4 @@
+a~b, b~c, a~c: True True False
+False True
+4 mm apart, rel_tol=1e-9: True
+4 mm apart, abs_tol=1e-3: False

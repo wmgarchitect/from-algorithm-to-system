@@ -1,0 +1,5 @@
+tolerance 0.001 in a mm model = 0.001 mm
+tolerance 0.001 in a m  model = 1 mm
+tolerance 0.001 in a ft model = 0.3048 mm
+3600 read as metres: 3.6 km
+3600 mm in metres:   3.6 m

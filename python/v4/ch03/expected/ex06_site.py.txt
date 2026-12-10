@@ -1,0 +1,5 @@
+worst error, mm (x, y, z)
+float32, real coordinates: 15.500, 250.000, 0.001
+float32, local base point: 0.008, 0.008, 0.001
+panel edge, real  coordinates: 1.0000 m
+panel edge, local coordinates: 1.2000 m
