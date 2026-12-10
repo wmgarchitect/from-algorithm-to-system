@@ -1,0 +1,4 @@
+step 0:    8 vertices,    6 faces, radius 1.732 to 1.732, V-E+F 2, sound True
+step 1:   26 vertices,   24 faces, radius 0.962 to 1.061, V-E+F 2, sound True
+step 2:   98 vertices,   96 faces, radius 0.878 to 0.910, V-E+F 2, sound True
+step 3:  386 vertices,  384 faces, radius 0.849 to 0.874, V-E+F 2, sound True

@@ -1,0 +1,7 @@
+0 -> 1 in face 0, twin in face 3
+0 -> 2 in face 1, twin in face 0
+0 -> 3 in face 2, twin in face 1
+0 -> 4 in face 3, twin in face 2
+1 -> 0 in face 3, twin in face 0
+1 -> 2 in face 0, twin in face None
+neighbours of 0, in order: [1, 2, 3, 4]

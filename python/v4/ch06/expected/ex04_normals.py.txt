@@ -1,0 +1,4 @@
+bottom face, Newell: (0, 0, -2)
+bottom face, unit:   (0, 0, -1)
+corner 6 normal:     (0.577, 0.577, 0.577)
+warped quad, unit:   (-0.025, -0.05, 0.998)
