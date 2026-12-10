@@ -1,0 +1,6 @@
+plugins: ['services', 'structure']
+rules: ['MEP-01', 'STR-01', 'STR-02']
+MEP-01 X-01 error duct not sized
+STR-01 B-02 warning depth 300 below span/20
+STR-02 B-01 crash KeyError: 'load'
+STR-02 B-02 crash KeyError: 'load'

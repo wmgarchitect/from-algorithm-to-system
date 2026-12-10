@@ -1,0 +1,3 @@
+True
+ValueError: rule 'FIRE-01' registered twice
+False 1 1

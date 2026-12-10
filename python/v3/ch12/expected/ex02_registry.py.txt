@@ -1,0 +1,5 @@
+DOOR-01 D-01 error narrower than 850 mm
+FIRE-01 W-02 error no fire rating
+WALL-02 W-02 warning thinner than 100 mm
+['DOOR-01', 'FIRE-01', 'WALL-02']
+2

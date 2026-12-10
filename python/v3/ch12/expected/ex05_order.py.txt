@@ -1,0 +1,2 @@
+['WALL-02', 'ZONE-01', 'FIRE-01', 'FIRE-02']
+CycleError: ['ZONE-01', 'FIRE-01', 'FIRE-02', 'ZONE-01']

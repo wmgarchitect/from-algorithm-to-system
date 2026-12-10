@@ -1,0 +1,4 @@
+W-02 no fire rating
+W-02 thinner than 100 mm
+D-01 narrower than 850 mm
+B-02 depth below span/20
