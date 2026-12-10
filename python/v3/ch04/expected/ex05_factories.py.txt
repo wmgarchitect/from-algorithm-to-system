@@ -1,0 +1,6 @@
+True False requires_FireRating
+W-01 []
+W-02 ['requires_FireRating']
+D-01 ['requires_IsExternal']
+W-03 ['requires_FireRating', 'requires_IsExternal']
+True False

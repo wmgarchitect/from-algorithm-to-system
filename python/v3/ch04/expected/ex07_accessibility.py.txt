@@ -1,0 +1,6 @@
+D-02  clear_width 800 mm < 850 mm
+C-01  width 1100 mm < 1200 mm
+R-01  gradient 1:10.7 steeper than 1:12
+R-02  gradient 1:10.0 steeper than 1:12
+R-02  rise 600 mm > 500 mm
+5 problems; 6 with 950 mm doors

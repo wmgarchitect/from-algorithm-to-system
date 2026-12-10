@@ -1,0 +1,6 @@
+== No storey ==
+1 issue(s) ['D-01']
+== Unrated walls ==
+1 issue(s) ['W-02']
+== Passed too early ==
+TypeError: 'list' object is not callable

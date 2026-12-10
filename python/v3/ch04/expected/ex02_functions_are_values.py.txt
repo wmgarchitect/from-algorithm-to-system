@@ -1,0 +1,5 @@
+True has_storey
+W-01 []
+W-02 ['is_rated']
+D-01 ['has_storey']
+2 0

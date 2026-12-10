@@ -1,0 +1,4 @@
+['W-02'] ['D-01']
+FireRating   ['W-02']
+IsExternal   ['D-01']
+LoadBearing  ['W-01', 'W-02', 'D-01']
