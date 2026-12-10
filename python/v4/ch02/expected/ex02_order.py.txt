@@ -1,0 +1,5 @@
+turn, then move: (10, 2, 0)
+move, then turn: (0, 12, 0)
+same matrix? False
+corner, turned about p: (2, 0.3, 0)
+corner, turned about 0: (0, 2.3, 0)

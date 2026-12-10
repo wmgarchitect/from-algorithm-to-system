@@ -1,0 +1,9 @@
+move, then unmove:  True
+turn, then unturn:  True
+unturn = transpose: True
+undo, reverse order: True
+undo, same order:    False
+det rotation         +1.000
+det scale 2, 2, 1    +4.000
+det mirror in x      -1.000
+det flatten to plan  +0.000
