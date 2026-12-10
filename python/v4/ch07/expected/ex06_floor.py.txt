@@ -1,0 +1,7 @@
+gross 1056 m2, net 974 m2
+D1 at (3, 3): on the floor
+D2 at (9, 12): inside core A
+D3 at (19, 23): inside shaft
+D4 at (33, 25): outside the floor
+D5 at (25, 9): on the floor
+D6 at (31.5, 7): inside core B

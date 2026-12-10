@@ -1,0 +1,3 @@
+area 440.0 m2, centre (8.818, 11.818)
+listed clockwise: -440.0
+core -24.0, net plate 416.0 m2
