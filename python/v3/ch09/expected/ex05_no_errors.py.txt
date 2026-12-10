@@ -1,0 +1,5 @@
+20.0 20.0 20.0
+0.0 0.0
+['A-DOOR', 'A-WALL', 'Defpoints']
+remove: KeyError('A-FURN')
+['A-101', 'A-102'] []

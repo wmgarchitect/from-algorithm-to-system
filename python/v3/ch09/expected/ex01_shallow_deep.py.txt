@@ -1,0 +1,6 @@
+A 101 C GA Plan L1
+{'discipline': 'A', 'sheet': 101, 'rev': 'C', 'title': 'GA Plan L1'}
+S201 Rev 3 Foundations.dwg   {'discipline': 'S', 'sheet': 201, 'rev': '3', 'title': 'Foundations'}
+A-102.pdf                    {'discipline': 'A', 'sheet': 102, 'rev': None, 'title': None}
+notes.txt                    None
+shallow: IndexError list index out of range

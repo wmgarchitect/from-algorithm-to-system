@@ -1,0 +1,2 @@
+names_shallow.py  {'functions': 8, 'params': 8, 'body': 8}  lines per interface item: 0.5
+names_deep.py     {'functions': 1, 'params': 1, 'body': 13}  lines per interface item: 6.5

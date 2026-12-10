@@ -1,0 +1,5 @@
+out/A-101_C.pdf [A1 landscape 300 colour]
+out/A-501_A.pdf [A2 portrait 300 colour]
+out/A-101_C.pdf [A1 landscape 300 colour]
+out/A-501_A.pdf [A2 portrait 300 colour]
+out/A-501_A.pdf [A2 portrait 150 grey]
