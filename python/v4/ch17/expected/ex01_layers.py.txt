@@ -1,0 +1,6 @@
+written: True
+Level 1         0 objects
+  Rooms         2 objects
+  Walls         1 objects
+Level 2         0 objects
+  Rooms         0 objects

@@ -1,0 +1,3 @@
+Meters           4.000 x     3.000  raw area        12.000  tolerance 0.001
+Millimeters   4000.000 x  3000.000  raw area  12000000.000  tolerance 0.001
+Feet            13.123 x     9.843  raw area       129.167  tolerance 0.001

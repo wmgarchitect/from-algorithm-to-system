@@ -1,0 +1,6 @@
+A-plan.3dm     Meters       layers 2  objects 3  ok
+B-facade.3dm   Millimeters  layers 2  objects 3  ok
+C-site.3dm     Meters       layers 2  objects 3  tolerance 10 mm
+D-import.3dm   Feet         layers 2  objects 3  imperial units
+E-sketch.3dm   Meters       layers 1  objects 3  everything on one layer
+F-broken.3dm   -            layers 0  objects 0  cannot be read

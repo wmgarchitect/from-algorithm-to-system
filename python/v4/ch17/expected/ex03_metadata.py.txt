@@ -1,0 +1,7 @@
+document  project  = Station canopy
+document  stage    = RIBA 4
+type P1 from north: 4 panels
+type P1 from south: 4 panels
+type P2 from north: 2 panels
+type P2 from south: 2 panels
+panels without a 'fire' string: 12
