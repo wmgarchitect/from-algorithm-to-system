@@ -8,3 +8,4 @@ out/
 *.tmp
 .mypy_cache/
 .ruff_cache/
+*.whl

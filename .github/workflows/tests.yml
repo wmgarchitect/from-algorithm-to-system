@@ -16,6 +16,11 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install pytest pytest-cov mypy==2.3.1 ruff==0.16.9
+      - name: Volume dependencies
+        run: |
+          for req in python/v*/requirements.txt; do
+            [ -f "$req" ] && python -m pip install -r "$req"
+          done
       - name: Run each chapter's tests (chapter tasks are for readers)
         run: |
           for ch in python/v*/ch*/; do
