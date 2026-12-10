@@ -1,0 +1,3 @@
+812 clash candidates from 3000 x 2000 = 6,000,000 pairs
+box tests in the tree: 65,878
+100 services checked against brute force: True

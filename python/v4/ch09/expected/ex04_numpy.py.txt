@@ -1,0 +1,3 @@
+numpy brute force and the k-d tree agree: True
+distances numpy computed: 40,000,000
+points the tree examined: 40,562

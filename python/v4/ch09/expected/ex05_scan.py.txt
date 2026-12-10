@@ -1,0 +1,4 @@
+24,381 design points, 20,000 scan points
+points examined per query: 30
+largest deviation 33 mm; 186 points beyond 20 mm
+flagged zone: arc 8.4 to 9.6 m, height 1.8 to 3.0 m

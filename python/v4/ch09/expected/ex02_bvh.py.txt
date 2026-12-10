@@ -1,0 +1,3 @@
+elements the duct's box touches: [1162, 1383, 4337, 4552]
+same as testing all 5000: True
+boxes tested by the BVH: 165
