@@ -1,0 +1,2 @@
+[(2, 'v2: 12 rooms'), (5, 'v1: 40 rooms')] {'rooms.csv': 'v1: 40 rooms'}
+[(5, 'v1: 40 rooms'), (7, 'v2: 12 rooms')] {'rooms.csv': 'v2: 12 rooms'}

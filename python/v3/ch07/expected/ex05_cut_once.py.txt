@@ -1,0 +1,5 @@
+t=2 doors done
+t=4 walls done
+t=7 slabs done
+t=7 report: {'doors': 31, 'walls': 120, 'slabs': 48}
+warning: model has no project north

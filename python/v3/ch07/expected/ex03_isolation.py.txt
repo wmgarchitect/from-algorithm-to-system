@@ -1,0 +1,5 @@
+Counter({3: 6})
+2 steps each: 6 orderings
+3 steps each: 20 orderings
+5 steps each: 252 orderings
+10 steps each: 184756 orderings

@@ -1,0 +1,7 @@
+Ar Aw Br Bw  -> 3
+Ar Br Aw Bw  -> 1
+Ar Br Bw Aw  -> 2
+Br Ar Aw Bw  -> 1
+Br Ar Bw Aw  -> 2
+Br Bw Ar Aw  -> 3
+Counter({3: 2, 1: 2, 2: 2})

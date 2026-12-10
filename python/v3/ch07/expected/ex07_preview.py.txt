@@ -1,0 +1,8 @@
+naive     shows [(3, 600), (6, 900), (7, 300)]
+          final 300 mm at t=7 (WRONG), 3 analyses run
+queued    shows [(7, 300), (9, 600), (13, 900)]
+          final 900 mm at t=13 (right), 3 analyses run
+dropping  shows [(7, 300), (11, 900)]
+          final 900 mm at t=11 (right), 2 analyses run
+versioned shows [(3, 600), (6, 900)]
+          final 900 mm at t=6 (right), 3 analyses run
