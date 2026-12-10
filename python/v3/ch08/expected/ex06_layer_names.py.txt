@@ -1,0 +1,12 @@
+a-door -> not uppercase, unknown discipline
+X-FURN -> unknown discipline
+A-WALL-EXT-NEW-1 -> bad depth
+0 -> unknown discipline, bad depth
+parts_of         -> -
+discipline_of    -> parts_of
+depth_of         -> parts_of
+is_upper         -> -
+known_discipline -> discipline_of
+valid_depth      -> depth_of
+problems_in      -> -
+print_report     -> problems_in

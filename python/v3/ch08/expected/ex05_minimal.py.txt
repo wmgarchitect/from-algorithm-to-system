@@ -1,0 +1,5 @@
+L00-L01: 19 x 174 mm risers, going 250 mm, NOT COMFORTABLE
+L01-L02: 17 x 176 mm risers, going 277 mm
+L02-L03: 19 x 174 mm risers, going 250 mm, NOT COMFORTABLE
+4.55 m well needed for L02-L03
+['L03 moved to 9.45 m'] L02-L03: 18 x 175 mm risers, going 265 mm

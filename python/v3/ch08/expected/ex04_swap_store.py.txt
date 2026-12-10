@@ -1,0 +1,5 @@
+list ['L00', 'L01', 'L02', 'L03']
+dict ['L00', 'L01', 'L02', 'L03']
+True
+L02-L03: 20 x 173 mm risers, going 237 mm, NOT COMFORTABLE
+9.6

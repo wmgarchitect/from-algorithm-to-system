@@ -1,0 +1,12 @@
+{'stair_report': []}
+['print']
+riser_count    -> -
+going_for      -> -
+comfortable    -> -
+design         -> comfortable, going_for, riser_count
+flights        -> -
+rise_between   -> -
+describe       -> -
+stair_lines    -> describe, design, flights, rise_between
+['codes', 'list', 'zip']
+['elevation_of']
