@@ -1,0 +1,27 @@
+# Office accessibility standard. Edited by the BIM manager.
+name = "Office accessibility standard"
+version = 2
+
+[[rules]]
+applies_to = "door"
+kind = "min"
+field = "width"
+value = 850          # mm, clear width
+
+[[rules]]
+applies_to = "corridor"
+kind = "min"
+field = "width"
+value = 1200
+
+[[rules]]
+applies_to = "ramp"
+kind = "max"
+field = "gradient"
+value = 0.0833       # 1 in 12
+
+[[rules]]
+applies_to = "door"
+kind = "one_of"
+field = "swing"
+value = ["in", "out"]

@@ -1,0 +1,7 @@
+corridor.min_width 1200  from office
+door.max_force_n   30    from office
+door.min_width     900   from project
+report.format      csv   from run
+report.language    tr    from project
+units              mm    from office
+850 6

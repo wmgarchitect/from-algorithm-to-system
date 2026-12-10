@@ -1,0 +1,2 @@
+True
+{'applies_to': 'ramp', 'kind': 'max', 'field': 'gradient', 'value': 0.0833}

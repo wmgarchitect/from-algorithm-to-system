@@ -1,0 +1,6 @@
+STANDARD line 5: min_area '1O' is not a number
+problems in the standard: 1; rooms not checked
+5 uses, 0 problems
+1.01: 8.6 m2 < 9.0 m2
+1.02: Ventilation missing
+1.03: floor 'carpet'

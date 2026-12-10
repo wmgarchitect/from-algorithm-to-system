@@ -1,0 +1,5 @@
+rules[0].value: expected a number, got '850'
+rules[1].kind: unknown kind 'maximum'
+rules[2]: missing 'field'
+rules[2].value: expected a list, got 'in'
+rules[3].value: expected a number, got True

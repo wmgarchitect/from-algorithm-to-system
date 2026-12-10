@@ -1,0 +1,2 @@
+{'version': 3, 'rules': [{'severity': 'error', 'applies_to': 'door', 'kind': 'min', 'field': 'width', 'value': 850}]}
+True 1

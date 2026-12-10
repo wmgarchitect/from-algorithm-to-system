@@ -1,0 +1,3 @@
+[False]
+TypeError: Object of type function is not JSON serializable
+<lambda>

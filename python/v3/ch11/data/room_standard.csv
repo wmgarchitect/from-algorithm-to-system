@@ -1,0 +1,6 @@
+use,min_area,required,floor
+bedroom,9.0,Name;Number;Area,timber;carpet
+bathroom,3.5,Name;Number;Area;Ventilation,tile
+kitchen,7.5,Name;Number;Area;Ventilation,tile;vinyl
+living,1O,Name;Number;Area,timber;carpet
+store,,Name;Number,

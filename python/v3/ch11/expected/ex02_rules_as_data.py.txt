@@ -1,0 +1,8 @@
+Office accessibility standard version 2
+D-02: width 800 not >= 850
+D-02: swing 'slide' not in ['in', 'out']
+C-01: width 1100 not >= 1200
+R-01: gradient 0.1 not <= 0.0833
+R-02: gradient missing
+5 findings with 900 mm doors
+{"applies_to": "door", "kind": "min", "field": "width", "value": 900}
