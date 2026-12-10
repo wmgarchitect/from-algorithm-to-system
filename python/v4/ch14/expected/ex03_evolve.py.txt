@@ -1,0 +1,8 @@
+generation  0: best score -0.1795
+generation 10: best score -0.2259
+generation 20: best score -0.2300
+generation 30: best score -0.2300
+generation 40: best score -0.2300
+generation 50: best score -0.2300
+angles: [52, 59, 67, 73, 72, 66]
+daylight 0.702, heat 0.242

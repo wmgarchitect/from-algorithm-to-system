@@ -1,0 +1,4 @@
+70 of 3000 designs are on the Pareto front
+least heat    heat 0.207 daylight 0.598 angles [55, 78, 75, 56, 78, 77]
+knee          heat 0.476 daylight 0.845 angles [1, 53, 52, 60, 58, 47]
+most daylight heat 0.959 daylight 0.945 angles [15, 18, 7, 11, 13, 18]

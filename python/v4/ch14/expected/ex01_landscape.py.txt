@@ -1,0 +1,6 @@
+start 0.5: stuck at x = 1.62, value 1.170
+start 2.5: stuck at x = 1.62, value 1.170
+start 4.5: stuck at x = 3.69, value 0.470
+start 6.5: stuck at x = 5.76, value 0.203
+start 8.5: stuck at x = 7.83, value 0.370
+fine grid search: x = 5.76, value 0.203
