@@ -1,0 +1,9 @@
+mullion 3.0 m, profile 50 mm
+mullion 3.2 m, profile 60 mm
+mullion 3.4 m, profile 60 mm
+mullion 3.6 m, profile 60 mm
+mullion 3.8 m, profile 60 mm
+matched branch by branch:
+  {0} [('p00', 0.4), ('p01', 0.4), ('p02', 0.4)]
+  {1} [('p10', 0.6), ('p11', 0.6), ('p12', 0.6)]
+  {2} [('p20', 0.6), ('p21', 0.6), ('p22', 0.6)]

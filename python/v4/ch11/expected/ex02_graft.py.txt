@@ -1,0 +1,11 @@
+as built:
+{0;0} N=2 ['a', 'b']
+{0;1} N=1 ['c']
+grafted:
+{0;0;0} N=1 ['a']
+{0;0;1} N=1 ['b']
+{0;1;0} N=1 ['c']
+flattened:
+{0} N=3 ['a', 'b', 'c']
+grafted twice, then flattened:
+{0} N=3 ['a', 'b', 'c']

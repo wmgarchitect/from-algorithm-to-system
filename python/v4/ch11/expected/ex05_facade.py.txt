@@ -1,0 +1,13 @@
+by floor: [8, 8, 8, 8]
+by bay:   [4, 4, 4, 4, 4, 4, 4, 4]
+by type:
+  {0} 1.2 x 3.3 m: 2 panels
+  {1} 1.2 x 3.6 m: 4 panels
+  {2} 1.2 x 4.2 m: 2 panels
+  {3} 1.5 x 3.3 m: 4 panels
+  {4} 1.5 x 3.6 m: 8 panels
+  {5} 1.5 x 4.2 m: 4 panels
+  {6} 1.8 x 3.3 m: 2 panels
+  {7} 1.8 x 3.6 m: 4 panels
+  {8} 1.8 x 4.2 m: 2 panels
+panels per height: {4.2: 8, 3.6: 16, 3.3: 8}
