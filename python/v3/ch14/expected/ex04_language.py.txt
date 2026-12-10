@@ -1,0 +1,11 @@
+['PORTS AND ADAPTERS', 'ADAPTER', 'DEPENDENCY INJECTION', 'FAKE', 'HOST FACES', 'UNITS AT THE EDGE', 'RULES AS DATA', 'INTERPRETER', 'SCHEMA', 'LAYERED SETTINGS']
+['HOST FACES', 'PORTS AND ADAPTERS'] ['HOST FACES', 'PORTS AND ADAPTERS']
+ 1. DEEP MODULE          depth 0  3.9
+ 2. NESTED MODEL         depth 0  3.6
+ 3. ONION                depth 0  3.10
+ 4. PLUG-IN REGISTRY     depth 0  3.12
+ 5. UNDO AS A LOG        depth 0  3.5
+ 6. COMMAND              depth 1  3.14
+17. STRATEGY             depth 1  3.4
+18. ADAPTER              depth 2  3.10
+24 patterns

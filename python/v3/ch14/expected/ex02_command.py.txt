@@ -1,0 +1,2 @@
+('0', 'A-WALL', 'A-DOOR', 'A-FURN')
+('0', 'A-WALL', 'A-DOOR') 2 changes kept

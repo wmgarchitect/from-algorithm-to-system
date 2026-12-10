@@ -1,0 +1,3 @@
+gross     91.2
+net       77.5
+lettable  66.0
