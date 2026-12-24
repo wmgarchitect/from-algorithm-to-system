@@ -18,7 +18,7 @@ every chapter has tests that prove the printed output is the real output.
 | 4 | Geometry and computational design | Python, C# | Chapters 4.1 to 4.21 |
 | 5 | BIM and AEC data | Python | Planned |
 | 6 | C# and .NET for AEC tools | C# | Planned |
-| 7 | AI applications | Python | Planned |
+| 7 | AI in design tools | Python | Planned |
 | 8 | Case studies in real code | Python, C# | Planned |
 
 Volume 1 builds one small teaching tool, `ifc-auditor`, a step per
