@@ -1,0 +1,10 @@
+  23 IfcBeam
+   2 IfcCableCarrierSegment
+  12 IfcColumn
+  40 IfcDuctSegment
+  82 IfcPipeSegment
+   1 IfcSlab
+36 structure, 124 services: 4464 pairs
+tolerance 0 mm: 165 candidate pairs after 3230 box tests
+tolerance 10 mm: 146 candidate pairs after 3214 box tests
+dropped by the tolerance: {'DR-1': 19}

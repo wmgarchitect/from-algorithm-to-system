@@ -1,0 +1,10 @@
+146 clashes of services with structure
+  Heating       IfcBeam    114
+  Power         IfcBeam     10
+  Supply air    IfcBeam     21
+  Supply air    IfcSlab      1
+7 clashes among the services
+   CHW-4/02 with SP-1/drop
+   LTHW-1/02 with SA-1/branch
+   LTHW-2/02 with SA-1/branch
+pairs reported in both orders: 0

@@ -1,0 +1,8 @@
+153 clashes, 6 issues
+parties                        clashes  elements   along x
+Chilled water / Sprinklers           1         2     5.4 to  5.4
+Heating / IfcBeam                  114        61     1.5 to 28.5
+Heating / Supply air                 6         7     5.7 to  7.0
+IfcBeam / Power                     10        11    15.0 to 28.5
+IfcBeam / Supply air                21        39     1.5 to 28.5
+IfcSlab / Supply air                 1         2    27.5 to 27.5

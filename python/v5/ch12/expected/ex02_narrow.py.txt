@@ -1,0 +1,6 @@
+branch box from (5.02, 1.9, 2.6) to (8.8, 4.84, 2.8)
+B-05       boxes overlap: True  clash at: (6.0, 2.64, 2.75)
+B-06       boxes overlap: True  clash at: (7.51, 3.85, 2.75)
+SP-1/drop  boxes overlap: True  clash at: -
+LTHW-3/02  boxes overlap: True  clash at: (6.24, 2.86, 2.78)
+CHW-1/02   boxes overlap: False clash at: -
