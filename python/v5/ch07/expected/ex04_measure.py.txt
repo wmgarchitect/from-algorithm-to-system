@@ -1,0 +1,4 @@
+space       floor m2  volume m3         library
+Reception      12.50      33.75    12.50  33.75
+Lobby          28.00      75.60    28.00  75.60
+WC              4.50      12.15     4.50  12.15

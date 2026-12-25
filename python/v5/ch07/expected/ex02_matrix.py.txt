@@ -1,0 +1,15 @@
+building in site
+      0.80   -0.60    0.00   10.00
+      0.60    0.80    0.00    5.00
+      0.00    0.00    1.00    0.00
+room in storey
+      1.00    0.00    0.00    7.00
+      0.00    1.00    0.00    0.00
+      0.00    0.00    1.00    0.00
+room in the world
+      0.80   -0.60    0.00   15.60
+      0.60    0.80    0.00    9.20
+      0.00    0.00    1.00    0.00
+same as the library: True
+outside in: origin (15.6, 9.2, 0.0) far corner (18.1, 14.2, 0.0)
+inside out: origin (17.0, 5.0, 0.0) far corner (19.5, 10.0, 0.0)

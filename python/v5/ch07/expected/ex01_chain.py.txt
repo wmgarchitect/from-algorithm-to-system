@@ -1,0 +1,4 @@
+#220 IfcSite           Site      (0.0, 0.0, 0.0)  -
+#225 IfcBuilding       Clinic    (10.0, 5.0, 0.0) (0.8, 0.6, 0.0)
+#228 IfcBuildingStorey Ground    (0.0, 0.0, 0.0)  -
+#248 IfcSpace          Reception (7.0, 0.0, 0.0)  -

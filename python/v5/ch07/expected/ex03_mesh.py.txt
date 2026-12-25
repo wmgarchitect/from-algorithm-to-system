@@ -1,0 +1,7 @@
+IfcExtrudedAreaSolid of depth 2.7 over a IfcArbitraryClosedProfileDef
+8 points, 12 triangles
+first triangle: [(15.6, 9.2, 2.7), (15.6, 9.2, 0.0), (19.6, 12.2, 0.0)]
+box from (14.1, 9.2, 0.0) to (19.6, 14.2, 2.7)
+the same room in a model in millimetres:
+  placement origin (15600.0, 9200.0, 0.0)
+  first mesh point (15.6, 9.2, 0.0)
