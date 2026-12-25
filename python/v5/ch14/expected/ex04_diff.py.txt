@@ -1,0 +1,12 @@
+61 elements and spaces before, 61 after
+unchanged: 54
+changed  IfcDoor D-02                placement
+changed  IfcDoor D-06                properties
+changed  IfcDoor D-07                attributes, type
+changed  IfcWallStandardCase PW-G1   attributes
+changed  IfcWindow W-G5              classification
+removed  IfcDoor D-12
+removed  IfcWindow W-12
+added    IfcDoor D-15
+added    IfcWindow W-12
+redrawn? IfcWindow W-12: same name, new GlobalId

@@ -1,0 +1,5 @@
+493 instances; 493 lines differ
+D-06 is #85 in one file and #1085 in the other
+#85=IfcDoor('1S$ubuSYnOKBdd8z4racQI',$,'D-06',$,$,#333,$,$,2
+#1085=IfcDoor('1S$ubuSYnOKBdd8z4racQI',$,'D-06',$,$,#1333,$,
+200 GlobalIds; 0 differ

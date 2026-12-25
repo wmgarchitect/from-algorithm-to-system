@@ -1,0 +1,10 @@
+attributes     {'Name': 'D-06', 'OverallHeight': 2.1, 'OverallWidth': 1
+properties     {'Pset_DoorCommon': {'SelfClosing': False, 'FireRating':
+type           Fire 1000
+in             Ground
+placement      [0.8, -0.6, 0.0, 18.85, 0.6, 0.8, 0.0, 13.2, 0.0, 0.0, 1
+classification []
+               week 1        week 1 again  week 2
+attributes     630a911525    630a911525    630a911525
+properties     dab3808f96    dab3808f96    2a56d61742
+placement      0171b97c4c    0171b97c4c    0171b97c4c
