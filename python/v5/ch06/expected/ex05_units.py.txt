@@ -1,0 +1,3 @@
+clinic        METRE      SQUARE_METRE  scale 1.0    D-02 is 0.9 wide = 0.900 m
+annex         MILLIMETRE SQUARE_METRE  scale 0.001  A-02 is 900 wide = 0.900 m
+annex in feet FOOT       SQUARE_METRE  scale 0.3048 A-02 is 900 wide = 274.320 m

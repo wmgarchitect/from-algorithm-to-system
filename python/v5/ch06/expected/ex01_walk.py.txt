@@ -1,0 +1,5 @@
+on the door: IfcPropertySet Pset_DoorCommon
+   FireRating = 'EI 60' IfcLabel
+on its type: IfcPropertySet Pset_DoorCommon
+   SelfClosing = True IfcBoolean
+   FireRating = 'EI 30' IfcLabel

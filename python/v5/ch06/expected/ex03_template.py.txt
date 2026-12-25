@@ -1,0 +1,6 @@
+513 templates: {'Pset': 420, 'Qto': 93}
+for a door: Pset_Condition, Pset_DoorCommon, Pset_DoorWindowGlazingType, Pset_EnvironmentalImpactIndicators ...
+Pset_DoorCommon: 19 properties, among them IfcLabel FireRating and IfcBoolean SelfClosing
+Clinic_Door        2  not in the standard
+Pset_DoorCommon    6  standard, uses 2 of 19, unknown: none
+Pset_WallCommon   18  standard, uses 3 of 11, unknown: none

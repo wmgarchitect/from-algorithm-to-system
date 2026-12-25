@@ -1,0 +1,7 @@
+IfcElementQuantity Qto_SpaceBaseQuantities
+   IfcQuantityArea NetFloorArea = 28.0
+properties only: {}
+quantities only: {'NetFloorArea': 28.0}
+Ground   6 spaces    82.0 m2
+First    5 spaces    65.0 m2
+total               147.0 m2
