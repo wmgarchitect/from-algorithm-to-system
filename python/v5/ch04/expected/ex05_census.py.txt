@@ -1,0 +1,15 @@
+IFC4, 100 instances, from IfcOpenShell
+
+   2 IfcBuildingElementProxy      2 untyped
+  14 IfcDoor                      - untyped
+   3 IfcSlab                      3 untyped
+   1 IfcStair                     1 untyped
+   8 IfcWall                      8 untyped
+  10 IfcWallStandardCase         10 untyped
+  12 IfcWindow                   12 untyped
+  50 elements
+
+  24 on First
+  26 on Ground
+proxies: Object 12, Object 13
+elements without a name: 0

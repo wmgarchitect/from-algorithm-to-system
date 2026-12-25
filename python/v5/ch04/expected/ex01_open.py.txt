@@ -1,0 +1,7 @@
+schema: IFC4
+written by: IfcOpenShell
+instances: 100
+with a GlobalId: 89
+project: Clinic  id in this file: 1
+found again by GlobalId: True
+found again by id: True

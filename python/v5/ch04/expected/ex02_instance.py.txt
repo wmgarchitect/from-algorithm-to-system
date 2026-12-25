@@ -1,0 +1,6 @@
+#85=IfcDoor('1S$ubuSYnOKBdd8z4racQI',$,'D-06',$,$,$,$,$,2.1,1.,$,$,$)
+IfcDoor D-06 1.0 None
+{'id': 85, 'type': 'IfcDoor', 'GlobalId': '1S$ubuSYnOKBdd8z4racQI', 'Name': 'D-06', 'OverallHeight': 2.1, 'OverallWidth': 1.0}
+IfcRelDefinesByType -> Fire 1000
+the type's occurrences: D-06 D-08 D-11
+AttributeError: no attribute 'FireRating'

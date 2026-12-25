@@ -1,0 +1,7 @@
+9 doors wider than 0.95 m: D-01 D-03 D-04 D-05 D-06 D-08 D-09 D-11 D-14
+  4 Access 1000
+  2 Double 1800
+  3 Fire 1000
+  5 Single 900
+{'First': 24, 'Ground': 26}
+refer to D-06: IfcRelContainedInSpatialStructure, IfcRelDefinesByProperties, IfcRelDefinesByType
