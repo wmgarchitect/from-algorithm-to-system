@@ -1,0 +1,5 @@
+D-06 -> IfcRelFillsElement -> O-06 -> IfcRelVoidsElement -> PW-G4
+the same walk as a function: PW-G4
+walls with two doors: PW-12 PW-G1 PW-G2 PW-G3
+openings with nothing in them: O-15
+host of window W-G1 is None

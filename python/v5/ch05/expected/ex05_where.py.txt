@@ -1,0 +1,19 @@
+door  storey  host    host is on
+D-01  Ground  EW-G1   Ground
+D-02  Ground  PW-G1   Ground
+D-03  Ground  PW-G2   Ground
+D-04  Ground  PW-G2   Ground
+D-05  Ground  PW-G3   Ground
+D-06  Ground  PW-G4   Ground
+D-07  Ground  PW-G1   Ground
+D-08  First   PW-14   First
+D-09  First   PW-11   First
+D-10  First   PW-12   First
+D-11  First   PW-13   First
+D-12  First   PW-G3   Ground   <-- differs
+D-13  First   PW-12   First
+D-14  First   EW-11   First
+
+opening O-15 in PW-G5 has no filling
+IfcBuildingElementProxy Object 13 is in nothing
+IfcStair ST-1 is in the building, not a storey

@@ -1,0 +1,7 @@
+Project Clinic
+  Site Site
+    Building Clinic  contains 1
+      BuildingStorey First  contains 24
+        spaces: Landing, Staff, Stair 1, Store, Treatment
+      BuildingStorey Ground  contains 25
+        spaces: Consult 1, Consult 2, Lobby, Reception, Stair G, WC

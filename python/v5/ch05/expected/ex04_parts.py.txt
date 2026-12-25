@@ -1,0 +1,10 @@
+plate, direct container: None
+plate, part of: CW-1
+plate, container found by the library: Ground
+Clinic > Site > Clinic > Ground > CW-1 > CW-1/P2
+Clinic > Site > Clinic > Ground > D-06
+Clinic > Site > Clinic > ST-1
+on Ground, contained directly: 25
+on Ground, by any route: 39
+of which openings: 9
+Object 13 has a parent: False

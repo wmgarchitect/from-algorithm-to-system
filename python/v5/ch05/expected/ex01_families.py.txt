@@ -1,0 +1,14 @@
+IfcRelAssigns       8 entities
+IfcRelAssociates    7 entities
+IfcRelConnects     21 entities
+IfcRelDeclares      1 entities
+IfcRelDecomposes    5 entities
+IfcRelDefines       5 entities
+
+  6 IfcRelAggregates
+  3 IfcRelContainedInSpatialStructure
+  2 IfcRelDefinesByProperties
+  4 IfcRelDefinesByType
+ 14 IfcRelFillsElement
+ 15 IfcRelVoidsElement
+ 44 relationships for 71 elements
