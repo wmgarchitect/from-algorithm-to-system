@@ -1,8 +1,9 @@
-door  merged                                              own
-D-08  {'SelfClosing': True, 'FireRating': 'EI 30'}        -
-D-11  {'SelfClosing': True, 'FireRating': 'EI 60'}        {'FireRating': 'EI 60'}
-D-06  {'SelfClosing': False, 'FireRating': 'EI 30'}       {'SelfClosing': False}
-D-02  {'SelfClosing': False}                              -
-D-01  {'SelfClosing': False}                              -
+door  SelfClosing  FireRating  stated on the door
+D-08  True         EI 30       -
+D-11  True         EI 60       FireRating
+D-06  False        EI 30       SelfClosing
+D-02  False        None        -
+D-01  False        None        -
+keys of a merged set: SelfClosing, id
 sets on D-01: Clinic_Door, Pset_DoorCommon
 a rating D-02 does not have: None

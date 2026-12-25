@@ -10,25 +10,17 @@ library = ifcopenshell.util.pset.PsetQto("IFC4")
 templates = library.templates[0].by_type("IfcPropertySetTemplate")
 kinds = Counter(t.Name.split("_")[0] for t in templates)
 print(len(templates), "templates:", dict(kinds))
-print(
-    "for a door:",
-    ", ".join(sorted(library.get_applicable_names("IfcDoor"))[:4]),
-    "...",
-)
+names = library.get_applicable_names("IfcDoor")
+print(len(names), "apply to a door, among them:")
+print("  " + ", ".join(sorted(n for n in names if "Door" in n)))
 
 template = library.get_by_name("Pset_DoorCommon")
 allowed = {
     p.Name: p.PrimaryMeasureType for p in template.HasPropertyTemplates
 }
-print(
-    "Pset_DoorCommon:",
-    len(allowed),
-    "properties, among them",
-    allowed["FireRating"],
-    "FireRating and",
-    allowed["SelfClosing"],
-    "SelfClosing",
-)
+print("Pset_DoorCommon defines", len(allowed), "properties:")
+for prop in ("FireRating", "SelfClosing", "ThermalTransmittance"):
+    print(f"  {prop:22}{allowed[prop]}")
 
 model = build()
 for name, count in sorted(

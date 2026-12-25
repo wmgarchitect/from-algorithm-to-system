@@ -9,13 +9,14 @@ models = {
     "annex": annex.build(),
     "annex in feet": annex.build("FEET", metric=False),
 }
+print(
+    f"{'model':15}{'lengths in':12}{'areas in':14}{'scale':8}one door"
+)
 for name, model in models.items():
     units = declared(model)
     door = model.by_type("IfcDoor")[1]
     width = door.OverallWidth
     print(
-        f"{name:14}{units['LENGTHUNIT']:11}{units['AREAUNIT']:14}"
-        f"scale {scale(model):<7}"
-        f"{door.Name} is {width:g} wide = "
-        f"{width * scale(model):.3f} m"
+        f"{name:15}{units['LENGTHUNIT']:12}{units['AREAUNIT']:14}"
+        f"{scale(model):<8}{width:g} = {width * scale(model):.1f} m"
     )
