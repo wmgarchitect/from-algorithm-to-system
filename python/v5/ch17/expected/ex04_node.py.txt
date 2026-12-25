@@ -1,0 +1,2 @@
+OUT: 6 written; 8 doors without a row; rows without a door: ['D-77']
+OUT on a second run: 0 written; Undo list: ['Set hardware']

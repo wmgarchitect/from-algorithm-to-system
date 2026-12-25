@@ -1,0 +1,4 @@
+by position: 7 doors written, 6 wrongly
+  for example ('D-01', 'Accessible') where the table says Entrance
+by key: 6 doors written, 0 wrongly
+  no row for: ['D-05']  no door for: ['D-99']

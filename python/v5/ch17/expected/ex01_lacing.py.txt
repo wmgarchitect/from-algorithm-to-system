@@ -1,0 +1,9 @@
+shortest: ['D-01:A', 'D-02:B']
+longest:  ['D-01:A', 'D-02:B', 'D-03:B', 'D-04:B']
+cross:    ['D-01:A', 'D-01:B']
+cross:    ['D-02:A', 'D-02:B']
+cross:    ['D-03:A', 'D-03:B']
+cross:    ['D-04:A', 'D-04:B']
+cross, inputs swapped:
+          ['D-01:A', 'D-02:A', 'D-03:A', 'D-04:A']
+          ['D-01:B', 'D-02:B', 'D-03:B', 'D-04:B']
