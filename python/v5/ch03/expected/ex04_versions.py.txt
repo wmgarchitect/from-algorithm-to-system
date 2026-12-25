@@ -1,0 +1,12 @@
+IFC2X3 to IFC4: 237 entities added, 114 removed
+IFC4 to IFC4X3_ADD2: 116 entities added, 16 removed
+
+                          IFC2X3    IFC4  IFC4X3
+IfcDoorStyle                 yes     yes       -
+IfcDoorType                    -     yes     yes
+IfcWallStandardCase          yes     yes     yes
+IfcWallElementedCase           -     yes       -
+IfcBuildingElement           yes     yes       -
+IfcBuiltElement                -       -     yes
+IfcBridge                      -       -     yes
+IfcAlignment                   -       -     yes

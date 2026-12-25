@@ -1,0 +1,17 @@
+IfcDoor > IfcBuildingElement > IfcElement > IfcProduct > IfcObject > IfcObjectDefinition > IfcRoot
+
+ 0 GlobalId                 IfcRoot        required
+ 1 OwnerHistory             IfcRoot        optional
+ 2 Name                     IfcRoot        optional
+ 3 Description              IfcRoot        optional
+ 4 ObjectType               IfcObject      optional
+ 5 ObjectPlacement          IfcProduct     optional
+ 6 Representation           IfcProduct     optional
+ 7 Tag                      IfcElement     optional
+ 8 OverallHeight            IfcDoor        optional
+ 9 OverallWidth             IfcDoor        optional
+10 PredefinedType           IfcDoor        optional
+11 OperationType            IfcDoor        optional
+12 UserDefinedOperationType IfcDoor        optional
+
+the same question in capitals: IfcDoor

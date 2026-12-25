@@ -1,0 +1,4 @@
+         entities abstract  rooted relations elements
+IFC2X3        653       97     301        49       59
+IFC4          776      123     419        47      136
+IFC4X3        876      133     484        50      158

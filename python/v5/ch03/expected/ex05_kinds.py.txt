@@ -1,0 +1,10 @@
+ 2  IfcCurtainWall       -
+ 1  IfcDoor              DOOR
+ 1  IfcWall              GLAZED SCREEN
+ 1  IfcWall              SHEAR
+ 1  IfcWallStandardCase  -
+ 3  IfcWallStandardCase  PARTITIONING
+
+wall schedule (IfcWall and its subtypes): 6
+vertical enclosure (walls and curtain walls): 8
+partitions to price: 3

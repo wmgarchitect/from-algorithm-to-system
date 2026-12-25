@@ -1,0 +1,9 @@
+IfcWallStandardCase is a kind of IfcWall: True
+IfcCurtainWall is a kind of IfcWall: False
+nearest shared ancestor: IfcBuildingElement
+
+class name equals 'IfcWall':      2
+by_type('IfcWall'):               6
+by_type, without subtypes:        2
+by_type('IfcCurtainWall'):        2
+by_type('IfcBuildingElement'):    9
