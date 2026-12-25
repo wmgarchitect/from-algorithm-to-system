@@ -1,0 +1,12 @@
+#11 IFCBUILDINGSTOREY: 10 arguments
+   0: '1QoaIDjonJk8wmOA6XigCf'
+   2: 'First'
+   8: Enum(name='ELEMENT')
+   9: 3200.0
+#13 IFCRELAGGREGATES: 6 arguments
+   0: '1xRbQEsQPIkO5aIay_8Ou3'
+   4: Ref(id=10)
+   5: [Ref(id=11)]
+#21 IFCPROPERTYSINGLEVALUE: 4 arguments
+   0: 'SelfClosing'
+   2: Typed(type='IFCBOOLEAN', value=True)

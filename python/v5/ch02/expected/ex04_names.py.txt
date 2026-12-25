@@ -1,0 +1,8 @@
+GlobalId        '1s$E0tmK9Kg8rnzUP8MXIa'
+Name            'D-11, store'
+OverallHeight   2100.0
+OverallWidth    1000.0
+PredefinedType  Enum(name='DOOR')
+OperationType   Enum(name='SINGLE_SWING_LEFT')
+inverse: IsTypedBy, IsDefinedBy, ContainedInStructure
+instances: 18 by hand, 18 by IfcOpenShell; same entities: True

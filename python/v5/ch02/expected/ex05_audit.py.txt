@@ -1,0 +1,5 @@
+IFC4 from 'a text editor', 18 instances
+doors: 2  door types: 0
+#32 refers to #23, which is not in the file
+GlobalId used more than once: 2RLboZXr9O3fiVfJfzhN5Q
+referred to by nothing: #22 #50
