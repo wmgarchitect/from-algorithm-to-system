@@ -1,0 +1,4 @@
+refused: ModificationOutsideTransaction
+Comments is still None
+Comments is now 'check me'
+Undo list: ['Add a comment']

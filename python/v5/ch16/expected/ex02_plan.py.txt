@@ -1,0 +1,5 @@
+failing: ['D-06']
+D-06 Comments -> 'CHECK F1: fire door does not close itself'
+the document has not been touched; Undo list: []
+applied: 1
+Undo list: ['Flag fire doors']
