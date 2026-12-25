@@ -1,0 +1,8 @@
+2027-03-08: 43 checks, 0 fixed, 5 new, 0 open, 0 removed
+  new  C1  DU-2 and B-1
+  new  I1  D-07
+  new  I1  D-11
+  new  R1  D-12
+  new  R3  Class 4
+exit code 1
+written: health.sqlite, issues-2027-03-08.bcf, report-2027-03-08.html

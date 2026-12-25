@@ -1,0 +1,9 @@
+requirements  22 findings  {'fail': 2, 'pass': 20}
+    I1 D-07         fail
+    I1 D-11         fail
+rules          9 findings  {'fail': 2, 'pass': 6, 'unknown': 1}
+    R1 D-12         fail
+    R3 Class 3      unknown
+    R3 Class 4      fail
+clashes       12 findings  {'fail': 1, 'pass': 11}
+    C1 DU-2 and B-1 fail

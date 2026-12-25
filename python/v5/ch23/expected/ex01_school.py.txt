@@ -1,0 +1,6 @@
+school-night1.ifc is about 12 kB
+Hillside Primary School / Teaching wing
+IfcSpace         10
+IfcDoor          12
+IfcBeam           4
+IfcDuctSegment    3

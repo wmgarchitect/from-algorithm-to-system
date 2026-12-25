@@ -1,0 +1,11 @@
+half a file opens without complaint: 4 doors of 12
+nightly: could not complete
+  ValueError: half.ifc is cut short
+exit code 2
+nightly: could not complete
+  ValueError: note.ifc is cut short
+exit code 2
+nightly: could not complete
+  FileNotFoundError: missing.ifc is not there
+exit code 2
+anything stored: False

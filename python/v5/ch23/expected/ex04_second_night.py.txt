@@ -1,0 +1,16 @@
+2027-03-09: 43 checks, 2 fixed, 3 new, 2 open, 1 removed
+  new  C1  DU-3 and B-3
+  new  I2  Library
+  new  R2  D-10
+  open I1  D-11
+  open R3  Class 4
+exit code 1 with 86 rows stored
+run again: exit code 1 with 86 rows stored
+2027-03-10: 43 checks, 0 fixed, 0 new, 5 open, 0 removed
+  open C1  DU-3 and B-3
+  open I1  D-11
+  open I2  Library
+  open R2  D-10
+  open R3  Class 4
+exit code 0
+exit code 1 when strict
