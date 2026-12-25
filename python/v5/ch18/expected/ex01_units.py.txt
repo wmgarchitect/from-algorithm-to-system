@@ -1,0 +1,5 @@
+F-01  x   1000 mm =  3.2808 ft   height 3000 mm = 9.8425 ft
+F-02  x   2200 mm =  7.2178 ft   height 3000 mm = 9.8425 ft
+F-03  x   3400 mm = 11.1549 ft   height 3000 mm = 9.8425 ft
+F-04  x   4600 mm = 15.0919 ft   height 3000 mm = 9.8425 ft
+a fin sent to Revit without converting would stand 305 m along the wall

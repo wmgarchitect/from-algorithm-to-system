@@ -1,0 +1,6 @@
+step                created updated deleted  ids
+first run, 8 fins         8       0       0  1001 to 1008, 8 walls
+again, no change          0       0       0  1001 to 1008, 8 walls
+spacing 1500              0       7       0  1001 to 1008, 8 walls
+10 fins                   2       0       0  1001 to 1010, 10 walls
+6 fins                    0       0       4  1001 to 1006, 6 walls

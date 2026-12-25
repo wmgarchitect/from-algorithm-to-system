@@ -1,0 +1,8 @@
+{'created': 0, 'updated': 3, 'deleted': 1}
+1001 was F-01 and is now F-01
+1002 was F-02 and is now F-02
+1003 was F-03 and is now F-04
+1004 was F-04 and is now F-05
+1005 was F-05 and is now F-06
+1006 was F-06 and is now deleted
+the sign for F-05 is on the wall that is now F-06

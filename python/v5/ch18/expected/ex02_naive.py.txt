@@ -1,0 +1,3 @@
+after run 1:  8 walls in 8 places
+after run 2: 16 walls in 8 places
+after run 3: 24 walls in 8 places
