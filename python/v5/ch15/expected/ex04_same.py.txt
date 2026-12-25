@@ -1,0 +1,16 @@
+mark  type in Revit    width  rating  agree
+D-01  Double 1800       1.80  None    yes
+D-02  Single 900        0.90  None    yes
+D-03  Access 1000       1.00  None    yes
+D-04  Access 1000       1.00  None    yes
+D-05  Access 1000       1.00  None    yes
+D-06  Fire 1000         1.00  EI 30   yes
+D-07  Single 900        0.90  None    yes
+D-08  Fire 1000         1.00  EI 30   yes
+D-09  Access 1000       1.00  None    yes
+D-10  Single 900        0.90  None    yes
+D-11  Fire 1000 EI60    1.00  EI 60   yes
+D-12  Single 900        0.90  None    yes
+D-13  Single 900        0.90  None    yes
+D-14  Double 1800       1.80  None    yes
+14 of 14 doors agree in storey, width, rating and closing

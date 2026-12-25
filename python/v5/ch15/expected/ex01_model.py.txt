@@ -1,0 +1,13 @@
+Levels   2 instances  0 types
+Doors   14 instances  5 types
+Rooms   11 instances  0 types
+1013 8f1c2b6e-clinic-000003f5 'Door D-06'
+  instance Mark          String    'D-06'
+  instance Level         ElementId 1001
+  instance Self Closing  Integer   0
+  instance Comments      String    None
+  type     Width         Double    3.280839895013123
+  type     Height        Double    6.889763779527559
+  type     Fire Rating   String    'EI 30'
+  type     Type Comments String    None
+{'String': 28, 'ElementId': 14, 'Integer': 14}

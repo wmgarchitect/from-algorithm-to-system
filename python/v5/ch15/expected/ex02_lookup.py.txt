@@ -1,0 +1,8 @@
+Mark          instance  'D-06'
+Width         type      3.280839895013123
+Fire Rating   type      'EI 30'
+Self Closing  instance  0
+Acoustic      None      None
+None
+D-08 is a 'Fire 1000' rated EI 30
+D-11 is a 'Fire 1000 EI60' rated EI 60

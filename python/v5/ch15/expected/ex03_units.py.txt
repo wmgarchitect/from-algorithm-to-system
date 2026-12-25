@@ -1,0 +1,6 @@
+parameter      in Revit     in SI
+Width           2.95276     0.900
+Height          6.88976     2.100
+Elevation      10.49869     3.200
+Area          301.38949    28.000
+the lobby's area with the factor of a length: 91.86
