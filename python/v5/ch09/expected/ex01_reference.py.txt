@@ -1,0 +1,7 @@
+on the door itself: 0 associations
+on its type: IfcRelAssociatesClassification
+  -> IfcClassificationReference EF_25_30_25 'Doors'
+  -> IfcClassification 'Uniclass 2015' from NBS
+[('Uniclass 2015', 'EF_25_30_25', 'Doors', 'type')]
+[('Uniclass 2015', 'EF_25_10_25', 'External walls', 'own')]
+8 references, 9 associations

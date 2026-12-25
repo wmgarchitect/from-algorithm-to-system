@@ -1,0 +1,8 @@
+code         longest key                       first key found
+EF_25_30_25  O2 Doors                          W0
+EF_25_30_97  O1 Openings                       W0
+EF_25_10_40  W1 Walls                          W0
+EF_25_55     W0 Walls and barriers, unsorted   W0
+EF_30        None                              None
+EF_250_10    None                              W0
+['EF', 'EF_250', 'EF_250_10']

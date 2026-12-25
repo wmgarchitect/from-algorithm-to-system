@@ -1,0 +1,12 @@
+['EF', 'EF_25', 'EF_25_30', 'EF_25_30_25']
+EF_25            Wall and barrier elements          41
+  EF_25_10       Walls                              17
+    EF_25_10_25  External walls                      8
+    EF_25_10_40  Internal walls                      8
+  EF_25_30       Openings                           24
+    EF_25_30_25  Doors                              14
+    EF_25_30_97  Windows                            10
+EF_30            Roofs, floor and paving elements    3
+EF_35            Stairs and ramps                    1
+  EF_35_10       Stairs                              1
+    EF_35_10_40  Internal stairs                     1

@@ -1,0 +1,10 @@
+EF_25_10       1  Walls
+EF_25_10_25    8  External walls
+EF_25_10_40    8  Internal walls
+EF_25_10_4O    1  NOT IN THE TABLE
+EF_25_30_25   14  Doors
+EF_25_30_97   10  Windows
+EF_30          3  Roofs, floor and paving elements
+EF_35_10_40    1  Internal stairs
+None           4  no code
+no code: Object 12, Object 13, W-G5, W-G6

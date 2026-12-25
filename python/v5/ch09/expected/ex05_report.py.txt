@@ -1,0 +1,14 @@
+O1 Openings                       10
+O2 Doors                          14
+S1 Stairs and ramps                1
+W1 Walls                           9
+W2 External walls                  8
+placed 42 of 50
+  Object 12 no code
+  Object 13 no code
+  PW-15     unknown code EF_25_10_4O
+  S-1       no section for EF_30
+  S-G       no section for EF_30
+  S-R       no section for EF_30
+  W-G5      no code
+  W-G6      no code
