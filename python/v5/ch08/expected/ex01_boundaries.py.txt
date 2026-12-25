@@ -1,0 +1,8 @@
+Lobby is bounded by IfcDoor D-01, external
+Lobby is bounded by IfcDoor D-02, internal
+Lobby is bounded by IfcDoor D-03, internal
+Lobby is bounded by IfcDoor D-04, internal
+Lobby is bounded by IfcDoor D-05, internal
+connectors that bound two spaces: 12
+that bound one: ['D-01', 'D-14']
+doors that bound none: ['D-12']

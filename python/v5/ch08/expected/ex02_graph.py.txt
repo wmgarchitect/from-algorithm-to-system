@@ -1,0 +1,18 @@
+Lobby:
+  Consult 1 by D-03
+  Consult 2 by D-04
+  Reception by D-05
+  WC by D-02
+  outside by D-01
+Stair G:
+  Reception by D-06
+  Stair 1 by ST-1
+Store:
+  Staff by D-13
+  Treatment by D-11
+1 to pass:
+  Landing, Lobby
+2 to pass:
+  Consult 1, Consult 2, Reception, Staff, Stair 1, Treatment, WC
+3 to pass:
+  Stair G, Store

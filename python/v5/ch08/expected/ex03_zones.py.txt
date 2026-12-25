@@ -1,0 +1,5 @@
+Public   3 spaces  45.0 m2  Ground
+Clinical 3 spaces  50.0 m2  First and Ground
+Staff    2 spaces  18.0 m2  First
+Escape   2 spaces  18.0 m2  First and Ground
+in no zone: Landing

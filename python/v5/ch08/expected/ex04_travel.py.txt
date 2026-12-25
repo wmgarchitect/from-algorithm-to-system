@@ -1,0 +1,7 @@
+Store to the nearest exit: 6.33 m by D-11, D-09, D-14
+  to D-11: 1.00
+  to D-09: 2.50
+  to D-14: 2.83
+in a straight line to D-14: 6.10 m
+from room centre to room centre: 10.00 m
+the stair: 6.45 m to walk

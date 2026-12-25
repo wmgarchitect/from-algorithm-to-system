@@ -1,0 +1,13 @@
+room            m  route                  no D-14
+Lobby        2.00  D-01                      2.00
+Reception    6.22  D-05 D-01                 6.22
+Consult 1    6.02  D-03 D-01                 6.02
+Consult 2    6.29  D-04 D-01                 6.29
+WC           6.28  D-02 D-01                 6.28
+Stair G     10.24  D-06 D-05 D-01           10.24
+Stair 1      4.00  D-08 D-14                16.69
+Landing      2.00  D-14                     20.25
+Treatment    5.58  D-09 D-14                24.97
+Staff        5.50  D-10 D-14                22.89
+Store        6.33  D-11 D-09 D-14           25.12
+over 18 m without D-14: Landing, Treatment, Staff, Store
