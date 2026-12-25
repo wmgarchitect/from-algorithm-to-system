@@ -1,0 +1,14 @@
+elements with no classification code:
+class                    name
+IfcBuildingElementProxy  Object 12
+IfcBuildingElementProxy  Object 13
+IfcWindow                W-G5
+IfcWindow                W-G6
+doors that bound no space:
+name  storey
+D-12  First
+doors by fire rating, the unrated included:
+rating  doors
+(none)  11
+EI 30   2
+EI 60   1

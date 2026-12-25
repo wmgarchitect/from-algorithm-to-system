@@ -1,0 +1,16 @@
+class                    n
+IfcDoor                  14
+IfcWindow                12
+IfcWallStandardCase      10
+IfcWall                  8
+IfcSlab                  3
+IfcBuildingElementProxy  2
+IfcStair                 1
+storey  spaces  area  mean  largest
+Ground  6       82.0  13.7  28.0
+First   5       65.0  13.0  22.0
+zone      area
+Clinical  50.0
+Public    45.0
+Staff     18.0
+Escape    18.0

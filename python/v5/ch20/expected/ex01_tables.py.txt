@@ -1,0 +1,12 @@
+element    50 rows
+property   60 rows
+space      11 rows
+boundary   26 rows
+code       46 rows
+class     name   type       storey
+IfcDoor   D-06   Fire 1000  Ground
+IfcStair  ST-1   None       Ground
+IfcWall   EW-G1  None       Ground
+pset             name         value  source
+Pset_DoorCommon  FireRating   EI 30  type
+Pset_DoorCommon  SelfClosing  0      own

@@ -1,0 +1,21 @@
+-- elements by storey
+storey  n
+Ground  26
+First   24
+-- elements without a type, by class
+class                    n
+IfcWindow                12
+IfcWallStandardCase      10
+IfcWall                  8
+IfcSlab                  3
+IfcBuildingElementProxy  2
+IfcStair                 1
+-- fire doors that do not close
+name  rating
+D-06  EI 30
+-- codes that are not element codes
+name   code
+PW-15  EF_25_10_4O
+-- spaces in no zone
+name     area
+Landing  16.0

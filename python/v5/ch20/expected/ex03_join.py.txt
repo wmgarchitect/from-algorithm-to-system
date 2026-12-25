@@ -1,0 +1,9 @@
+fire doors and whether they close themselves:
+name  storey  rating  closes  source
+D-06  Ground  EI 30   0       own
+D-08  First   EI 30   1       type
+D-11  First   EI 60   1       type
+doors of each room, through the boundary table:
+room     doors  marks
+Lobby    5      D-01 D-02 D-03 D-04 D-05
+Landing  4      D-08 D-09 D-10 D-14
