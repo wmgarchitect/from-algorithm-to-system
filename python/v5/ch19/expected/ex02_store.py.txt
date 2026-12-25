@@ -1,0 +1,4 @@
+4 types + 14 doors + 1 root = 19 objects, 3509 bytes
+D-06 refers to its type by id: 196e0536...
+which is Fire 1000 rated EI 30
+sent again: 19 objects; same root: True

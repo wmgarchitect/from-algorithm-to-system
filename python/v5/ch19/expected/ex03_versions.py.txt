@@ -1,0 +1,7 @@
+version 1: 19 objects, 3509 bytes
+version 2 added 3 objects, 1138 bytes
+12 doors are the very same objects in both
+only in version 1: ['D-02', 'D-06']
+only in version 2: ['D-02', 'D-06']
+9b8c1a36 Stage 4 issue
+b3c1864b Fire door and WC door corrected
