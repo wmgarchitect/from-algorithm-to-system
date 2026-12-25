@@ -16,7 +16,7 @@ every chapter has tests that prove the printed output is the real output.
 | 2 | Data and algorithms | Python | Chapters 2.1 to 2.19 |
 | 3 | Software design | Python | Chapters 3.1 to 3.16 |
 | 4 | Geometry and computational design | Python, C# | Chapters 4.1 to 4.21 |
-| 5 | BIM and AEC data | Python | In progress: 5.1 to 5.23 |
+| 5 | BIM and AEC data | Python | Chapters 5.1 to 5.23 |
 | 6 | C# and .NET for AEC tools | C# | Planned |
 | 7 | AI in design tools | Python | Planned |
 | 8 | Case studies in real code | Python, C# | Planned |
@@ -34,8 +34,9 @@ python/v2/ch01/ ... ch19/   examples and the chapter task
 python/v3/ch01/ ... ch16/   examples and the chapter task
 python/v4/ch01/ ...         examples and the chapter task;
                             requirements.txt: numpy, rhino3dm
-python/v5/ch01/ ...         examples and the chapter task
-                            requirements.txt: ifcopenshell
+python/v5/ch01/ ... ch23/   examples and the chapter task;
+                            requirements.txt: ifcopenshell,
+                            ifctester, bcf-client
   tests/                    tests for the examples, the auditor and the task
 csharp/                     C# volumes, later
 ```
