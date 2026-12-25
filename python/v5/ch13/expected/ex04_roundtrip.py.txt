@@ -1,0 +1,10 @@
+sent 4 topics
+status  assigned to             title
+Open    structure@example.org   2 elements are proxies
+        about: Object 12, Object 13
+Closed  architect@example.org   Fire door D-06 does not close itself
+        about: D-06
+Open    bim@example.org         Window W-G5 has no classification
+        about: W-G5
+Open    bim@example.org         Window W-G6 has no classification
+        about: W-G6

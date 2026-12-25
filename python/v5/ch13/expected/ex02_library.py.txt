@@ -1,0 +1,4 @@
+Fire door D-06 does not close itself | Open | architect@example.org
+about: IfcDoor D-06
+Closed | 2 comments
+last: architect@example.org - Closer added to the type.

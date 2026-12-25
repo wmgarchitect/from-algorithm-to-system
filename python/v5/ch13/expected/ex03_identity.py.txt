@@ -1,0 +1,9 @@
+F1  Fire door D-06 does not close itself
+M1  2 elements are proxies
+C1  Window W-G5 has no classification
+C1  Window W-G6 has no classification
+week 1:  4 topics with a new id each run, 4 with an id made from the key
+week 2:  8 topics with a new id each run, 4 with an id made from the key
+week 3: 12 topics with a new id each run, 4 with an id made from the key
+592a9b83-729d-589a-85ad-29e411ad2e8a
+592a9b83-729d-589a-85ad-29e411ad2e8a

@@ -1,0 +1,33 @@
+   67  bcf.version
+  739  3d9c1b5e-0c8a-4c59-9d57-6e1f2a7b4c10/markup.bcf
+  285  3d9c1b5e-0c8a-4c59-9d57-6e1f2a7b4c10/viewpoint.bcfv
+<?xml version="1.0" encoding="UTF-8"?>
+<Markup>
+  <Topic Guid="3d9c1b5e-0c8a-4c59-9d57-6e1f2a7b4c10"
+         TopicType="Issue"
+         TopicStatus="Open">
+    <Title>Fire door D-06 does not close itself</Title>
+    <CreationDate>2026-12-07T09:00:00</CreationDate>
+    <CreationAuthor>bim@example.org</CreationAuthor>
+    <AssignedTo>architect@example.org</AssignedTo>
+    <Description>Check F1: SelfClosing is false.</Description>
+  </Topic>
+  <Comment Guid="36583dea-6eaf-5df1-8087-45ce40947d5b">
+    <Date>2026-12-07T09:00:00</Date>
+    <Author>bim@example.org</Author>
+    <Comment>Found by the check.</Comment>
+  </Comment>
+  <Viewpoints Guid="2b6ed63e-1b57-5696-95a4-3c583750664d">
+    <Viewpoint>viewpoint.bcfv</Viewpoint>
+  </Viewpoints>
+</Markup>
+
+<VisualizationInfo Guid="2b6ed63e-1b57-5696-95a4-3c583750664d">
+  <Components>
+    <Selection>
+      <Component IfcGuid="1S$ubuSYnOKBdd8z4racQI" />
+    </Selection>
+    <Visibility DefaultVisibility="true" />
+  </Components>
+</VisualizationInfo>
+
