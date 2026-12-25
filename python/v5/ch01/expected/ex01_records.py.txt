@@ -1,0 +1,6 @@
+3c6ef362 D-01 type 9e3779b1
+daa66d13 D-02 type 9e3779b1
+78dde6c4 D-02 type 9e3779b1
+same mark: True  same door: False
+after renaming: D-01A is still 3c6ef362
+doors: 3  names: 2

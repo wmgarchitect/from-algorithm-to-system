@@ -1,0 +1,7 @@
+door  type          fire_rating  self_closing  undercut
+D-08  Fire 1000         'EI 30'          True         3   own: {}
+D-11  Fire 1000         'EI 60'          True         3   own: {'fire_rating': 'EI 60'}
+D-06  Fire 1000         'EI 30'         False         3   own: {'self_closing': False}
+D-05  Access 1000            ''         False         0   own: {'undercut': 0}
+no value anywhere for 'acoustic_rating'
+values stored: 24 with types, 71 without

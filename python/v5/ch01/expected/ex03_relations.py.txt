@@ -1,0 +1,6 @@
+Ground: 6 rooms, 7 doors
+First: 5 rooms, 7 doors
+doors of the Lobby: D-01 D-02 D-03 D-04 D-05 D-06
+D-07 joins: Reception and Consult 1
+the Stair is on: Ground, First
+doors with one room only: D-01 D-14

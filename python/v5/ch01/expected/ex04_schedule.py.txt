@@ -1,0 +1,9 @@
+type          count  width   fire  closer  marks
+Access 1000       4   1.00      -      no  03 04 05 09
+Double 1800       2   1.80      -      no  01 14
+Fire 1000         3   1.00  EI 30     yes  06 08 11
+Single 900        5   0.90      -      no  02 07 10 12 13
+
+D-05: undercut is 0, its type says 10
+D-06: self_closing is False, its type says True
+D-11: fire_rating is 'EI 60', its type says 'EI 30'
