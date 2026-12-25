@@ -1,0 +1,5 @@
+not applicable  47
+pass             2
+fail             1
+pass: D-08, D-11
+fail: D-06: Pset_DoorCommon.SelfClosing is False, not True

@@ -1,0 +1,13 @@
+pass       Doors state whether they close themselves
+           all 14
+FAIL       Fire doors close themselves
+           1 of 3: D-06
+pass       Walls carry a Uniclass element code
+           all 8
+pass       Spaces state their net floor area
+           all 11
+NOT TESTED Ramps state their slope
+           applies to nothing
+FAIL       No proxies
+           found Object 12, Object 13
+the tool's own summary: 4 of 6 specifications pass, 97% of checks pass

@@ -1,0 +1,8 @@
+specification                               applies pass fail  ok
+Doors state whether they close themselves        14   14    0  yes
+Fire doors close themselves                       3    2    1  NO
+Walls carry a Uniclass element code               8    8    0  yes
+Spaces state their net floor area                11   11    0  yes
+Ramps state their slope                           0    0    0  yes
+No proxies                                        2    0    0  NO
+D-06: The property value "False" does not match the requirements

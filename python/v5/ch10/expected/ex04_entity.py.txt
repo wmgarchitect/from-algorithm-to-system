@@ -1,0 +1,10 @@
+{'IfcWall': 8, 'IfcWallStandardCase': 10}
+entity IFCWALL:
+  applies to 8, fails 0, status True
+entity IFCWALL or IFCWALLSTANDARDCASE:
+  applies to 18, fails 1, status False
+  PW-15: The references "['EF_25_10_4O']" do not match the requirements
+ramps, at least 0 expected:
+  applies to 0, fails 0, status True
+ramps, at least 1 expected:
+  applies to 0, fails 0, status False
