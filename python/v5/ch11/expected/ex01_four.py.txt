@@ -1,0 +1,6 @@
+{'n/a': 11, 'fail': 1, 'pass': 2}
+D-06
+{'n/a': 11, 'fail': 1, 'unknown': 2}
+  D-06: fail, does not close itself
+  D-08: unknown, SelfClosing not stated
+  D-11: unknown, SelfClosing not stated

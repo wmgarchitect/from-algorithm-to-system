@@ -1,0 +1,13 @@
+rule   pass fail  n/a  unknown
+F1        2    1   11        0
+A1        7    2    5        0
+A2        4    2    5        0
+F2       11    0    0        0
+F3        0    0    9        2
+F1 fail    D-06       does not close itself
+A1 fail    D-02       clear width 0.80 m
+A1 fail    D-07       clear width 0.80 m
+A2 fail    WC         no step-free route
+A2 fail    Treatment  no step-free route
+F3 unknown Stair G    no wall bounds this space in the model
+F3 unknown Stair 1    no wall bounds this space in the model

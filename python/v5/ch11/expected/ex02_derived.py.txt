@@ -1,0 +1,11 @@
+EI 30   30
+REI 60  60
+60      60
+FD30S   30
+fire    None
+None    None
+clear 0.80 m: 5 doors
+clear 0.90 m: 7 doors
+clear 1.70 m: 2 doors
+  D-02: clear width 0.80 m
+  D-07: clear width 0.80 m

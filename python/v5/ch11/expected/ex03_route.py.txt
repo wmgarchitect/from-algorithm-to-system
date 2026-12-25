@@ -1,0 +1,6 @@
+doors of at least 0.85 m clear:
+  reached: Lobby, Reception, Consult 1, Consult 2
+  not reached: WC, Treatment
+doors of at least 0.80 m clear:
+  reached: Lobby, Reception, Consult 1, Consult 2, WC
+  not reached: Treatment
