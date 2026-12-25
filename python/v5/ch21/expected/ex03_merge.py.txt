@@ -1,0 +1,21 @@
+near     'Fire  1000'  Fire 1000
+conflict 'D-11'        TypeName: 'Fire 1000' here, 'Fire 1000-60' there
+near     'W-G5 '       W-G5
+near     'w-12'        W-12
+unknown  'W-17'        
+
+Name  TypeName     Space             SerialNumber
+D-11  Fire 1000    Store, Treatment  NJ-2026-0411
+D-12  Single 900   Landing           NJ-2026-0412
+W-G3  Window 1200  reception         HG-88103
+W-G5  n/a          n/a               n/a
+W-G6  Window 600   WC                HG-88106
+
+dangling: Component W-12 TypeName = 'n/a'
+dangling: Component W-G5 TypeName = 'n/a'
+dangling: Component W-12 Space = 'n/a'
+dangling: Component W-G3 Space = 'reception'
+dangling: Component W-G5 Space = 'n/a'
+
+Type       38% of 32 cells before,  91% of 56 after
+Component  56% of 234 cells before,  75% of 234 after

@@ -1,0 +1,9 @@
+to the contractor:
+  write 'Fire 1000', not 'Fire  1000'
+  write 'W-G5', not 'W-G5 '
+  write 'W-12', not 'w-12'
+  W-17 is not in the model: where is it?
+  W-G3 Space 'reception' names nothing
+to the design team:
+  D-11: TypeName: 'Fire 1000' here, 'Fire 1000-60' there
+  space Landing is in no zone

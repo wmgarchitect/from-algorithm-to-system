@@ -1,0 +1,8 @@
+Name,Category,Description,Manufacturer,ModelNumber,WarrantyDurationParts,WarrantyDurationUnit
+Single 900,,Timber door single leaf,Northgate Joinery,NJ-S900,5,year
+Access 1000,,Timber door wide single leaf,Northgate Joinery,NJ-A1000,5,year
+Fire  1000,,Fire door EI 30 with closer,Northgate Joinery,NJ-F1000-30,10,year
+Fire 1000-60,EF_25_30_25,Fire door EI 60 with closer,Northgate Joinery,NJ-F1000-60,10,year
+Double 1800,,Timber door double leaf,Northgate Joinery,NJ-D1800,5,year
+Window 1200,EF_25_30_97,Fixed light 1200 by 1500,Halden Glazing,HG-1215-F,10,year
+Window 600,EF_25_30_97,Top hung light 600 by 900,Halden Glazing,HG-0609-T,10,year

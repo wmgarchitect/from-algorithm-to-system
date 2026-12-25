@@ -1,0 +1,14 @@
+repeated keys: []
+spaces in no zone: ['Landing']
+references that name nothing: 25
+  Component.Space = 'n/a': 13 rows, D-12 to W-G6
+  Component.TypeName = 'n/a': 12 rows, W-11 to W-G6
+cells with a value:
+  Contact      2 of    3    67%
+  Facility     5 of    6    83%
+  Floor        8 of    8   100%
+  Space       44 of   66    67%
+  Zone        30 of   40    75%
+  Type        12 of   32    38%
+  Component  131 of  234    56%
+  Attribute   66 of   77    86%

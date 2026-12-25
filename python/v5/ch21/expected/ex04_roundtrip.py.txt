@@ -1,0 +1,5 @@
+8 files: Attribute.csv Component.csv Contact.csv Facility.csv ...
+Name,CreatedBy,TypeName,Space,Description,ExtObject,ExtIdent
+D-02,bim@clinic.example,Single 900,"Lobby, WC",n/a,IfcDoor,07nxMCX
+same after reading back: True
+areas are text: ['28', '12.5', '14', '14'] sum needs float()

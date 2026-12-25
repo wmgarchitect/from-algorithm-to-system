@@ -1,0 +1,31 @@
+Contact     1 rows
+Facility    1 rows
+Floor       2 rows
+Space      11 rows
+Zone       10 rows
+Type        4 rows
+Component  26 rows
+Attribute  11 rows
+
+Name       Category  FloorName  NetArea
+Lobby      n/a       Ground     28
+Reception  n/a       Ground     12.5
+Consult 1  n/a       Ground     14
+
+Name         Category     Manufacturer
+Single 900   EF_25_30_25  n/a
+Access 1000  EF_25_30_25  n/a
+Fire 1000    EF_25_30_25  n/a
+Double 1800  EF_25_30_25  n/a
+
+Name  TypeName    Space               ExtObject
+D-02  Single 900  Lobby, WC           IfcDoor
+D-06  Fire 1000   Reception, Stair G  IfcDoor
+D-12  Single 900  n/a                 IfcDoor
+W-G1  n/a         n/a                 IfcWindow
+
+Name         Category         SheetName  RowName      Value
+SelfClosing  Pset_DoorCommon  Component  D-06         False
+SelfClosing  Pset_DoorCommon  Type       Single 900   False
+SelfClosing  Pset_DoorCommon  Type       Access 1000  False
+FireRating   Pset_DoorCommon  Type       Fire 1000    EI 30
