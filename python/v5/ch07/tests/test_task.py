@@ -43,7 +43,7 @@ def test_origin_in_a_model_that_is_not_turned(square):
         pytest.approx((17.0, 5.0, 0.0))
     )
     assert task.origin(square, named(square, "Staff")) == (
-        pytest.approx((10.0, 9.0, 3.2))
+        pytest.approx((18.0, 9.0, 3.2))
     )
 
 
@@ -103,8 +103,8 @@ def test_distance(turned):
     assert task.distance(turned, lobby, named(turned, "Reception")) == (
         pytest.approx(7.0)
     )
-    assert task.distance(turned, lobby, named(turned, "Treatment")) == (
-        pytest.approx(3.2)
+    assert task.distance(turned, lobby, named(turned, "Stair 1")) == (
+        pytest.approx(12.4193, abs=1e-4)
     )
     assert task.distance(turned, lobby, lobby) == 0.0
 
@@ -141,8 +141,8 @@ def test_tolerance(fresh):
         staff.ObjectPlacement.PlacementRelTo
     )
     point = staff.ObjectPlacement.RelativePlacement.Location
-    point.Coordinates = (0.0, 4.0, 0.005)
+    point.Coordinates = (8.0, 4.0, 0.005)
     assert task.off_level(fresh) == []
     assert task.off_level(fresh, tol=0.001) == ["Staff"]
-    point.Coordinates = (0.0, 4.0, -0.5)
+    point.Coordinates = (8.0, 4.0, -0.5)
     assert task.off_level(fresh) == ["Staff"]
