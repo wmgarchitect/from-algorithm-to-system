@@ -1,0 +1,3 @@
+report.html written, 12 lines
+scripts: 0  links: 0  bars: 7
+<td class="">&lt;b&gt;Landing&lt;/b&gt; &amp; stairs</td>

@@ -1,0 +1,8 @@
+rule                                judged   pass   fail   unkn proven
+R1 Fire doors close themselves           3      2      1      0    67%
+R2 Every door bounds a space            14     13      1      0    93%
+R3 Every element has a valid code       50     45      5      0    90%
+R4 Every space is in a zone             11     10      1      0    91%
+R5 No window is wider than 1.5 m        12      0      0     12     0%
+R6 Exit doors are 1.0 m or wider         2      2      0      0   100%
+R7 No ramp is steeper than 1 in 12       0      0      0      0    n/a

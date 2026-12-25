@@ -1,0 +1,5 @@
+183 rows
+delivery,rule,title,guid,name,status
+week 1,R1,Fire doors close themselves,1S$ubuSYnOKBdd8z4racQI,D-06,fail
+week 2,R1,Fire doors close themselves,1S$ubuSYnOKBdd8z4racQI,D-06,pass
+week 2,R1,Fire doors close themselves,0$9scJ7M9GB9NVwt411ax9,D-08,pass

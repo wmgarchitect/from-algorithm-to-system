@@ -1,0 +1,13 @@
+week 1: 8 failures, 72 of 92 passed
+week 2: 6 failures, 79 of 91 passed
+{'fixed': 3, 'new': 2, 'open': 4, 'removed': 1}
+  fixed   R1  D-06
+  fixed   R3  W-G5
+  fixed   R4  Landing
+  new     R2  D-09
+  new     R5  W-13
+  open    R2  D-12
+  open    R3  Object 12
+  open    R3  PW-15
+  open    R3  W-G6
+  removed R3  Object 13

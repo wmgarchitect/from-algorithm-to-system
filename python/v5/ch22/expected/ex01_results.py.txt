@@ -1,0 +1,8 @@
+92 results from 7 rules
+{'fail': 8, 'pass': 72, 'unknown': 12}
+R1  0$9scJ7M9GB9NVwt411ax9  D-08      pass
+R1  0tbYzHKJfRpQcXj5BdN3bz  D-11      pass
+R1  1S$ubuSYnOKBdd8z4racQI  D-06      fail
+R2  3bHdR$riXMQP9LWhugZqbP  D-12      fail
+R3  2iHDaucnDVT8Z$E5lDuI5V  Object 12 fail
+R3  3$zBivM7rKfR8x_h8fbUJV  Object 13 fail
