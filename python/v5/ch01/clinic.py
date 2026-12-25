@@ -2,98 +2,57 @@
 
 from bim import Model
 
+# fmt: off
 ROOMS = {
-    "Ground": [
-        "Lobby",
-        "Reception",
-        "Consult 1",
-        "Consult 2",
-        "WC",
-        "Stair",
-    ],
+    "Ground": ["Lobby", "Reception", "Consult 1", "Consult 2", "WC",
+               "Stair"],
     "First": ["Landing", "Treatment", "Staff", "Store"],
 }
 
-# mark, type, storey, from room, to room, own properties
+# name: width, fire rating, self-closing, undercut in millimetres
+TYPES = {
+    "Single 900":  (0.9, "",      False, 10),
+    "Access 1000": (1.0, "",      False, 10),
+    "Fire 1000":   (1.0, "EI 30", True,  3),
+    "Double 1800": (1.8, "",      False, 10),
+}
+
+# mark, type, storey, from room, to room, the door's own properties
 DOORS = [
     ("D-01", "Double 1800", "Ground", "Outside", "Lobby", {}),
     ("D-02", "Single 900", "Ground", "Lobby", "Reception", {}),
     ("D-03", "Access 1000", "Ground", "Lobby", "Consult 1", {}),
     ("D-04", "Access 1000", "Ground", "Lobby", "Consult 2", {}),
     ("D-05", "Access 1000", "Ground", "Lobby", "WC", {"undercut": 0}),
-    (
-        "D-06",
-        "Fire 1000",
-        "Ground",
-        "Lobby",
-        "Stair",
-        {"self_closing": False},
-    ),
+    ("D-06", "Fire 1000", "Ground", "Lobby", "Stair",
+     {"self_closing": False}),
     ("D-07", "Single 900", "Ground", "Reception", "Consult 1", {}),
     ("D-08", "Fire 1000", "First", "Stair", "Landing", {}),
     ("D-09", "Access 1000", "First", "Landing", "Treatment", {}),
     ("D-10", "Single 900", "First", "Landing", "Staff", {}),
-    (
-        "D-11",
-        "Fire 1000",
-        "First",
-        "Landing",
-        "Store",
-        {"fire_rating": "EI 60"},
-    ),
+    ("D-11", "Fire 1000", "First", "Landing", "Store",
+     {"fire_rating": "EI 60"}),
     ("D-12", "Single 900", "First", "Staff", "Store", {}),
-    (
-        "D-13",
-        "Single 900",
-        "First",
-        "Treatment",
-        "Staff",
-        {"finish": "oak"},
-    ),
+    ("D-13", "Single 900", "First", "Treatment", "Staff",
+     {"finish": "oak"}),
     ("D-14", "Double 1800", "First", "Landing", "Terrace", {}),
 ]
+# fmt: on
 
 
 def build() -> Model:
     m = Model()
-    types = {
-        "Single 900": m.add_type(
+    types = {}
+    for name, (width, rating, closer, undercut) in TYPES.items():
+        types[name] = m.add_type(
             "Door",
-            "Single 900",
-            width=0.9,
+            name,
+            width=width,
             height=2.1,
-            fire_rating="",
-            self_closing=False,
-            undercut=10,
-        ),
-        "Access 1000": m.add_type(
-            "Door",
-            "Access 1000",
-            width=1.0,
-            height=2.1,
-            fire_rating="",
-            self_closing=False,
-            undercut=10,
-        ),
-        "Fire 1000": m.add_type(
-            "Door",
-            "Fire 1000",
-            width=1.0,
-            height=2.1,
-            fire_rating="EI 30",
-            self_closing=True,
-            undercut=3,
-        ),
-        "Double 1800": m.add_type(
-            "Door",
-            "Double 1800",
-            width=1.8,
-            height=2.1,
-            fire_rating="",
-            self_closing=False,
-            undercut=10,
-        ),
-    }
+            fire_rating=rating,
+            self_closing=closer,
+            undercut=undercut,
+        )
     storeys, rooms = {}, {}
     for storey, names in ROOMS.items():
         storeys[storey] = m.add("Storey", storey)
